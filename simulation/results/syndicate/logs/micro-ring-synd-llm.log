@@ -1,0 +1,3 @@
+ring   syndicate-llm            AR 64MiB (TP activation)             2683.815
+ring   syndicate-llm            AR 256MiB (DP gradient)              10629.195
+ring   syndicate-llm            A2A 128MiB (MoE dispatch/combine)    21254.82

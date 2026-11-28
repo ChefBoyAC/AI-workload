@@ -1,0 +1,6 @@
+# Files read inside the Linux container must keep LF endings, even on a Windows
+# checkout (core.autocrlf=true turns the entrypoint shebang into bash + CR and breaks it).
+*.sh text eol=lf
+backends/** text eol=lf
+topologies/** text eol=lf
+shared/** text eol=lf

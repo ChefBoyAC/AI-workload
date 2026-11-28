@@ -1,0 +1,39 @@
+[validate] G*: analytical=55332.94 ns3=62048.885 ok=True (888s)
+[validate] top1: analytical=55325.9 ns3=62153.855 ok=True (775s)
+[validate] top2: analytical=55326.58 ns3=62804.25 ok=True (664s)
+[validate] top3: analytical=55328.94 ns3=62044.885 ok=True (665s)
+{"config": "moe-v1-ring-p1", "evaluated_plans": 212, "start_analytical_us": 55332.94, "best_analytical_us": 55325.9}
+BEST: {
+ "name": "top3",
+ "analytical_us": 55328.94,
+ "ns3_ok": true,
+ "ns3_jct_us": 62044.885,
+ "ns3_exposed_comm_us": 56017.885,
+ "ns3_wall_s": 664.8,
+ "error": null,
+ "plan": {
+  "topology": "ring",
+  "ar_impl": [
+   "ring"
+  ],
+  "a2a_impl": [
+   "ring"
+  ],
+  "splits": 8,
+  "active_chunks": 8,
+  "inter_dim": "baseline",
+  "motifs": {
+   "tp_activation.FWD": 1,
+   "moe_dispatch.FWD": 1,
+   "moe_combine.FWD": 1,
+   "dp_grad_bucket.WG": 1
+  },
+  "priority": {
+   "tp_activation.FWD": 0,
+   "moe_dispatch.FWD": 0,
+   "moe_combine.FWD": 0,
+   "dp_grad_bucket.WG": 2
+  },
+  "enforcer_us": 5
+ }
+}

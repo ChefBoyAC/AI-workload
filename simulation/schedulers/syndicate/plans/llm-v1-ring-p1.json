@@ -1,0 +1,21 @@
+{
+  "topology": "ring",
+  "ar_impl": [
+    "ring"
+  ],
+  "a2a_impl": [
+    "ring"
+  ],
+  "splits": 16,
+  "active_chunks": 16,
+  "inter_dim": "baseline",
+  "motifs": {
+    "tp_activation.FWD": 1,
+    "dp_grad_bucket.WG": 1
+  },
+  "priority": {
+    "tp_activation.FWD": 1,
+    "dp_grad_bucket.WG": 2
+  },
+  "enforcer_us": 5
+}

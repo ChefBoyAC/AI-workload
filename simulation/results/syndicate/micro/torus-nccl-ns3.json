@@ -1,0 +1,47 @@
+{
+  "topology": "torus",
+  "label": "nccl",
+  "backend": "ns3",
+  "plan": {
+    "topology": "torus",
+    "ar_impl": [
+      "ring",
+      "ring",
+      "ring"
+    ],
+    "a2a_impl": [
+      "ring",
+      "ring",
+      "ring"
+    ],
+    "splits": 8,
+    "active_chunks": 8,
+    "inter_dim": "baseline",
+    "motifs": {},
+    "priority": {},
+    "enforcer_us": 0
+  },
+  "rows": [
+    {
+      "case": "AR 64MiB (TP activation)",
+      "time_us": 2692.012,
+      "busbw_GBps": 24.93,
+      "ok": true,
+      "error": null
+    },
+    {
+      "case": "AR 256MiB (DP gradient)",
+      "time_us": 10738.766,
+      "busbw_GBps": 25.0,
+      "ok": true,
+      "error": null
+    },
+    {
+      "case": "A2A 128MiB (MoE dispatch/combine)",
+      "time_us": 7188.363,
+      "busbw_GBps": 18.67,
+      "ok": true,
+      "error": null
+    }
+  ]
+}

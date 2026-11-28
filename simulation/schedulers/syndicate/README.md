@@ -1,48 +1,78 @@
-# Scheduler: SYNDICATE (Astra-SIM approximation)
+# Scheduler: SYNDICATE (ASTRA-sim stand-in)
 
 Owner: Varindra Seegobin. Reported as **"SYNDICATE-inspired"** (Scheduler 5 in Progress Report 2).
+Paper: K. Mahajan, C.-H. Chu, S. Sridharan, A. Akella, *Better Together: Jointly Optimizing ML
+Collective Scheduling and Execution Planning using SYNDICATE*, NSDI 2023.
 
-SYNDICATE [Mahajan et al., NSDI 2023] plans and schedules collectives jointly. It splits
-each collective into smaller **motifs**, picks which links each motif uses, and sets the
-order the motifs run in. A runtime **enforcer** makes every GPU follow that order.
-Astra-SIM has no SYNDICATE, so this folder reproduces the core mechanism as a stand-in.
+## What SYNDICATE is (one paragraph)
 
-## What the stand-in does
+Today's stack decides two things in two different places. The **framework** (PyTorch DDP,
+ByteScheduler) decides the *order* comm-ops are issued (default PyTorch order is FIFO). The
+**comm library** (NCCL) decides *how* each comm-op runs, greedily picking the fastest
+algorithm for that one op (ring vs tree, which links). Each comm-op is one non-preemptible
+kernel. SYNDICATE (1) breaks comm-ops into smaller **motifs** (segmentation = fewer bytes per
+motif, splining = fewer destinations per motif), (2) **jointly** chooses the execution plan
+for every motif and the order motifs run in, using an MCMC search driven by a simulator/cost
+model, and (3) runs a per-worker **enforcer** that makes every GPU execute motifs in exactly
+that order. Gains come from better compute/comm overlap, comm/comm overlap on separate
+links, and less incast.
 
-| SYNDICATE mechanism | How it is represented here | Status |
+## How each mechanism is represented in ASTRA-sim
+
+| SYNDICATE (paper section) | Stand-in here | Code |
 |---|---|---|
-| Split collectives into motifs | `SYNDICATE_MOTIFS=k` splits every collective layer in the text trace into `k` motif layers (`<layer>_m0..m{k-1}`), equal bytes each | done |
-| Motif order (schedule) | Layer order in the trace = dependency order; motifs of one collective run in emitted order | done (fixed order) |
-| Enforcer overhead | `SYNDICATE_MOTIF_DELAY_NS` of compute placed before every motif after the first | done |
-| Link choice per motif (plan) | Same per-dimension `system.json` knobs as NCCL (`ring`/`direct`) | TODO |
-| AllToAll as custom collective ("splines") | Should go through the Astra-SIM CollectiveAPI (Chakra custom collective) | TODO |
-| Offline plan search | Sweep `SYNDICATE_MOTIFS` × order per config, keep the best JCT | TODO |
+| Training DAG input (§4.1 A) | The exact DAG Chakra builds from the shared text workload, rebuilt node for node. With an unchanged plan the JCT equals the NCCL column | `src/syndicate/dag.py` |
+| Segmentation into motifs (§4.2.1) | Comm-op of S bytes → k motif nodes of S/k; children wait for all k (output repack) | `plan.apply_plan` |
+| Splining of all-to-all (§4.2.1) | `direct<w>` all-to-all: each GPU sends to at most w peers at a time (Rail only; Ring/Torus all-to-all must relay) | `plan.ALGOS` |
+| Physical / execution plan per motif (§4.2, Fig. 10) | Per-dimension algorithm (ring / direct / halvingDoubling / doubleBinaryTree), chunking, inter-dimension order | `Plan.system_json` |
+| Scheduling order (§4.3) | Motif priority → node id. ASTRA-sim issues the lowest-id ready collective first, so ids = the order the enforcer imposes | `plan._priority_topo_sort` |
+| Joint optimizer, MCMC (§4.3.1, Pseudocode 1) | Metropolis-Hastings over plans; start = NCCL plan; cost = ASTRA-sim analytical congestion-aware JCT | `src/syndicate/search.py` |
+| Feedback / replanning (§4.4) | Top-N plans re-run on ns-3; the best ns-3 JCT is reported | `search.py` |
+| Enforcer overhead (§4.4) | Node of `enforcer_us` (default 5 µs) before every motif. It is a GPU compute node: a CPU-op node is more faithful but makes ns-3 never finish (`SYNDICATE_ENFORCER_KIND=cpu` to try it) | `plan.apply_plan` |
+| Microbenchmarks as cost model (§6.6) | Per-collective timing per plan | `src/syndicate/microbench.py` |
 
-`system.json` files here match `schedulers/nccl/` on purpose. That way the only thing that
-differs from the NCCL column is the motif split and ordering, so a JCT gap can be
-attributed to SYNDICATE's mechanism.
+### What the stand-in cannot model (say this in the report)
+
+* **Comm/comm overlap on separate channels.** ASTRA-sim's workload layer allows **one
+  collective in flight per NPU** (`HardwareResource::is_available`). That is the same
+  "one comm-op at a time" interface the paper criticizes. SYNDICATE's ability to run an
+  all-reduce over NVLink *while* an all-to-all uses PCIe/Ethernet (§6.5) is therefore not
+  modeled. Motif *ordering* and *interleaving* are.
+* **Heterogeneous parallel channels.** Our fabrics have one link class per dimension;
+  SYNDICATE's testbed had NVLink + PCIe + RoCE + TCP between the same GPUs.
+* **Optimizer runtime.** Search happens offline, so its cost is not part of the JCT
+  (also true in the paper: the optimizer is out-of-band).
+
+## Results
+
+See [`REPORT.md`](REPORT.md) for the matrix numbers, ablation and explanation. Speedup vs
+NCCL (ns-3, 1 step): LLM Torus 1.20×, Ring 1.002×, Rail 1.012×; MoE Torus 1.20×,
+Ring 0.9997×, Rail 1.006×.
+
+| File | Contents |
+|---|---|
+| `results/ns3/syndicate-*.json` / `.astra_sim.log` | Matrix cells, same format as `nccl-*` |
+| `results/syndicate/search-*.json` | Every ns-3-validated candidate and the chosen plan |
+| `results/syndicate/trace-*.json` | Full MCMC trace (each proposal, cost, accepted or not) |
+| `results/syndicate/ablation-*.json` | Each part of the chosen plan applied alone |
+| `results/syndicate/micro/*.json` | Per-collective microbenchmarks |
+| `results/syndicate/torus-split-sweep.json` | LLM-Torus JCT vs number of chunks |
+| `schedulers/syndicate/plans/*.json` | Chosen plan per config (used by `SCHEDULER=syndicate`) |
 
 ## Run
 
-From `simulation/`:
-
 ```bash
+cd simulation
+docker compose build                     # once
+# 1) search (writes schedulers/syndicate/plans/<wl>-<topo>-p<passes>.json + results/syndicate/)
+docker compose run --rm --entrypoint python matrix -m src.syndicate.search --workload moe-v1 --topology rail
+# 2) matrix cell with the saved plan (same interface as the other columns)
 SCHEDULER=syndicate docker compose run --rm moe-rail
-SCHEDULER=syndicate SYNDICATE_MOTIFS=8 SYNDICATE_MOTIF_DELAY_NS=500 docker compose run --rm llm-ring
+# 3) per-collective microbenchmarks / ablation / export to results/ns3
+docker compose run --rm --entrypoint python matrix -m src.syndicate.microbench --topology rail
+docker compose run --rm --entrypoint python matrix -m src.syndicate.ablate --workload llm-v1 --topology torus
+python -m src.syndicate.export
 ```
 
-The knobs used are recorded in `generated/results.json` under `extra.syndicate`.
-With `SYNDICATE_MOTIFS=1` the trace is byte-identical to the NCCL/baseline trace.
-
-## Expected results (from the Related Work table)
-
-- **Best:** MoE-v1 on Rail. Motifs can keep the AllToAll on the 300 GB/s intra-server links.
-- **Worst:** LLM-v1 on Ring. There is one link class and a single path, so planning has
-  nothing to choose between and the per-motif overhead is pure cost.
-
-## Next steps
-
-1. Run all 6 cells with the default knobs and save the results under `results/ns3/syndicate-*.json`.
-2. Offline search: sweep `k ∈ {1,2,4,8,16}` and the delay per cell, then report the best one and the sweep.
-3. Add the AllToAll custom collective via the CollectiveAPI so link choice is modeled.
-4. Fill the SYNDICATE row and subsection in the report.
+On Windows, check out with LF line endings for the files the container reads
+(`simulation/.gitattributes` handles this), or the entrypoint fails with `bash\r`.

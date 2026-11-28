@@ -1,0 +1,4 @@
+[ablate] llm-v1-torus-p1 inter_dim: 16462.132 (211s) 
+[ablate] llm-v1-torus-p1 motifs+order: 16459.132 (223s) 
+[ablate] llm-v1-torus-p1 chunking: 13661.444 (237s) 
+[ablate] llm-v1-torus-p1 no_enforcer_best: 13651.444 (238s) 

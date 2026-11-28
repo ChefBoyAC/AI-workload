@@ -1,0 +1,57 @@
+{
+  "topology": "torus",
+  "label": "syndicate-moe",
+  "backend": "ns3",
+  "plan": {
+    "topology": "torus",
+    "ar_impl": [
+      "ring",
+      "ring",
+      "ring"
+    ],
+    "a2a_impl": [
+      "ring",
+      "ring",
+      "ring"
+    ],
+    "splits": 32,
+    "active_chunks": 16,
+    "inter_dim": "roundRobin",
+    "motifs": {
+      "tp_activation.FWD": 1,
+      "moe_dispatch.FWD": 1,
+      "moe_combine.FWD": 1,
+      "dp_grad_bucket.WG": 1
+    },
+    "priority": {
+      "tp_activation.FWD": 1,
+      "moe_dispatch.FWD": 1,
+      "moe_combine.FWD": 2,
+      "dp_grad_bucket.WG": 0
+    },
+    "enforcer_us": 5
+  },
+  "rows": [
+    {
+      "case": "AR 64MiB (TP activation)",
+      "time_us": 2135.988,
+      "busbw_GBps": 31.42,
+      "ok": true,
+      "error": null
+    },
+    {
+      "case": "AR 256MiB (DP gradient)",
+      "time_us": 8495.964,
+      "busbw_GBps": 31.6,
+      "ok": true,
+      "error": null
+    },
+    {
+      "case": "A2A 128MiB (MoE dispatch/combine)",
+      "time_us": 5721.187,
+      "busbw_GBps": 23.46,
+      "ok": true,
+      "error": null
+    }
+  ]
+}

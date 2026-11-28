@@ -1,0 +1,167 @@
+{
+  "config": "llm-v1-ring-p1",
+  "workload": "llm-v1",
+  "topology": "ring",
+  "passes": 1,
+  "enforcer_us": 5,
+  "chains": 4,
+  "iters": 150,
+  "temperature": 0.01,
+  "search_seconds": 73.8,
+  "evaluated_plans": 129,
+  "proposals": 182,
+  "start_analytical_us": 14761.14,
+  "best_analytical_us": 14757.9,
+  "validated": [
+    {
+      "name": "G*",
+      "analytical_us": 14761.14,
+      "ns3_ok": true,
+      "ns3_jct_us": 16416.309,
+      "ns3_exposed_comm_us": 13403.309,
+      "ns3_wall_s": 255.6,
+      "error": null,
+      "plan": {
+        "topology": "ring",
+        "ar_impl": [
+          "ring"
+        ],
+        "a2a_impl": [
+          "ring"
+        ],
+        "splits": 8,
+        "active_chunks": 8,
+        "inter_dim": "baseline",
+        "motifs": {
+          "tp_activation.FWD": 1,
+          "dp_grad_bucket.WG": 1
+        },
+        "priority": {
+          "tp_activation.FWD": 0,
+          "dp_grad_bucket.WG": 0
+        },
+        "enforcer_us": 5
+      }
+    },
+    {
+      "name": "top1",
+      "analytical_us": 14757.9,
+      "ns3_ok": true,
+      "ns3_jct_us": 16371.78,
+      "ns3_exposed_comm_us": 13358.78,
+      "ns3_wall_s": 211.3,
+      "error": null,
+      "plan": {
+        "topology": "ring",
+        "ar_impl": [
+          "ring"
+        ],
+        "a2a_impl": [
+          "ring"
+        ],
+        "splits": 16,
+        "active_chunks": 16,
+        "inter_dim": "baseline",
+        "motifs": {
+          "tp_activation.FWD": 1,
+          "dp_grad_bucket.WG": 1
+        },
+        "priority": {
+          "tp_activation.FWD": 1,
+          "dp_grad_bucket.WG": 2
+        },
+        "enforcer_us": 5
+      }
+    },
+    {
+      "name": "top2",
+      "analytical_us": 14758.14,
+      "ns3_ok": true,
+      "ns3_jct_us": 16413.309,
+      "ns3_exposed_comm_us": 13400.309,
+      "ns3_wall_s": 201.3,
+      "error": null,
+      "plan": {
+        "topology": "ring",
+        "ar_impl": [
+          "ring"
+        ],
+        "a2a_impl": [
+          "ring"
+        ],
+        "splits": 8,
+        "active_chunks": 8,
+        "inter_dim": "baseline",
+        "motifs": {
+          "tp_activation.FWD": 1,
+          "dp_grad_bucket.WG": 1
+        },
+        "priority": {
+          "tp_activation.FWD": 0,
+          "dp_grad_bucket.WG": 2
+        },
+        "enforcer_us": 5
+      }
+    },
+    {
+      "name": "top3",
+      "analytical_us": 14758.38,
+      "ns3_ok": true,
+      "ns3_jct_us": 16487.313,
+      "ns3_exposed_comm_us": 13474.313,
+      "ns3_wall_s": 178.0,
+      "error": null,
+      "plan": {
+        "topology": "ring",
+        "ar_impl": [
+          "ring"
+        ],
+        "a2a_impl": [
+          "ring"
+        ],
+        "splits": 4,
+        "active_chunks": 4,
+        "inter_dim": "baseline",
+        "motifs": {
+          "tp_activation.FWD": 1,
+          "dp_grad_bucket.WG": 1
+        },
+        "priority": {
+          "tp_activation.FWD": 0,
+          "dp_grad_bucket.WG": 2
+        },
+        "enforcer_us": 5
+      }
+    }
+  ],
+  "best": {
+    "name": "top1",
+    "analytical_us": 14757.9,
+    "ns3_ok": true,
+    "ns3_jct_us": 16371.78,
+    "ns3_exposed_comm_us": 13358.78,
+    "ns3_wall_s": 211.3,
+    "error": null,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  }
+}

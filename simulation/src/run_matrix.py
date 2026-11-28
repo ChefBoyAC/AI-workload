@@ -5,8 +5,7 @@ Environment:
   WORKLOAD=llm-v1|moe-v1          (required for matrix mode; default llm-v1)
   TOPOLOGY=ring|rail|torus        (default rail)
   SCHEDULER=nccl|baseline|syndicate  (default nccl)
-  SYNDICATE_MOTIFS=<int>          motifs per collective when SCHEDULER=syndicate (default 4)
-  SYNDICATE_MOTIF_DELAY_NS=<int>  per-motif enforcer overhead in ns (default 1000)
+  PASSES=<int>                    training iterations (syndicate column only; default 1)
   BACKEND=ns3|analytical          (default ns3 — fair matrix baseline)
   GENERATE=1|0                    regenerate text workload (default 1)
   ASTRA_SIM_HOME                  Astra-SIM checkout (default /opt/astra-sim)
@@ -108,19 +107,7 @@ def copy_analytical_network(root: Path, topology: str, out_topology: Path) -> Pa
     return network_dst
 
 
-def syndicate_knobs(scheduler: str) -> dict:
-    """Motif split knobs; only SYNDICATE changes the trace, others get k=1."""
-    if scheduler != "syndicate":
-        return {"motifs": 1, "motif_delay_ns": 0}
-    return {
-        "motifs": int(os.environ.get("SYNDICATE_MOTIFS", "4")),
-        "motif_delay_ns": int(os.environ.get("SYNDICATE_MOTIF_DELAY_NS", "1000")),
-    }
-
-
-def write_workload_text(
-    root: Path, workload: str, out_dir: Path, *, motifs: int = 1, motif_delay_ns: int = 0
-) -> tuple[Path, dict]:
+def write_workload_text(root: Path, workload: str, out_dir: Path) -> tuple[Path, dict]:
     """
     Build Chakra text workload from the Rail YAML knobs (same payloads as matrix params).
     Unit count (GPUs/NPUs) is applied later at conversion time (16 for Ring/Rail/Torus).
@@ -129,18 +116,14 @@ def write_workload_text(
     if workload == "llm-v1":
         config = load_config(root / "config" / "llm_v1_rail.yaml")
         params = llm_params_from_config(config)
-        text_path = write_llm_text_workload(
-            params, out_dir, motifs=motifs, motif_delay_ns=motif_delay_ns
-        )
+        text_path = write_llm_text_workload(params, out_dir)
         doc = build_llm_workload_document(params)
         write_json_replace(out_dir / "llm_v1_workload.json", doc)
         return text_path, doc
 
     config = load_config(root / "config" / "moe_rail.yaml")
     params = moe_params_from_config(config)
-    text_path = write_moe_text_workload(
-        params, out_dir, motifs=motifs, motif_delay_ns=motif_delay_ns
-    )
+    text_path = write_moe_text_workload(params, out_dir)
     doc = build_workload_document(params)
     write_json_replace(out_dir / "moe_workload.json", doc)
     return text_path, doc
@@ -217,6 +200,9 @@ def main() -> int:
     print(f"BACKEND={backend}  (default is ns3 — fair baseline for all schedulers)")
     print(f"GENERATE={env_flag('GENERATE', '1')}")
 
+    if scheduler == "syndicate":
+        return run_syndicate(root, workload, topology, backend)
+
     generated = root / "generated"
     wl_dir = generated / "workload"
     topo_dir = generated / "topology"
@@ -234,9 +220,7 @@ def main() -> int:
     remote_memory = sys_dir / "remote_memory.json"
 
     if env_flag("GENERATE", "1"):
-        text_path, workload_doc = write_workload_text(
-            root, workload, wl_dir, **syndicate_knobs(scheduler)
-        )
+        text_path, workload_doc = write_workload_text(root, workload, wl_dir)
     else:
         candidate = (
             wl_dir / "llm_v1_workload.txt"
@@ -298,7 +282,6 @@ def main() -> int:
             "workload": workload,
             "topology": topology,
             "scheduler": scheduler,
-            "syndicate": syndicate_knobs(scheduler) if scheduler == "syndicate" else None,
             "backend": backend,
             "npus": npus,
             "experiment": str(experiment_dir(root, workload, topology)),
@@ -316,6 +299,36 @@ def main() -> int:
         print(f"  {key}: {value}")
     print(f"  JCT proxy (us): {results['jct_proxy_us']}")
     print(f"Wrote {results_path}")
+    return 0
+
+
+def run_syndicate(root: Path, workload: str, topology: str, backend: str) -> int:
+    """SYNDICATE column: run the plan the optimizer saved (src/syndicate/search.py)."""
+    from .syndicate.plan import Plan
+    from .syndicate.runner import run_plan
+
+    passes = int(os.environ.get("PASSES", "1"))
+    tag = f"{workload}-{topology}-p{passes}"
+    plan_path = root / "schedulers" / "syndicate" / "plans" / f"{tag}.json"
+    if not plan_path.exists():
+        raise FileNotFoundError(f"No SYNDICATE plan {plan_path}; run python -m src.syndicate.search first")
+    plan = Plan.from_json(json.loads(plan_path.read_text(encoding="utf-8")))
+    work = root / "generated" / "syndicate" / "matrix"
+    r = run_plan(workload=workload, topology=topology, plan=plan, passes=passes, backend=backend, work_dir=work)
+    if not r.ok:
+        raise RuntimeError(r.error)
+    _, workload_doc = write_workload_text(root, workload, root / "generated" / "workload")
+    results = build_results_document(
+        run_name=f"{workload}_{topology}_syndicate_{backend}",
+        log_text=Path(r.log_path).read_text(encoding="utf-8"),
+        workload_doc=workload_doc,
+        extra={"workload": workload, "topology": topology, "scheduler": "syndicate",
+               "backend": backend, "npus": TOPOLOGY_NPUS[topology], "passes": passes,
+               "plan": plan.to_json(), "log_file": r.log_path},
+    )
+    path = write_results(results, root / "generated" / "results.json")
+    print(f"  JCT proxy (us): {results['jct_proxy_us']}")
+    print(f"Wrote {path}")
     return 0
 
 

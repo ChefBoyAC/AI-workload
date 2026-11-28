@@ -1,0 +1,197 @@
+{
+  "config": "moe-v1-rail-p1",
+  "workload": "moe-v1",
+  "topology": "rail",
+  "passes": 1,
+  "enforcer_us": 5,
+  "chains": 4,
+  "iters": 150,
+  "temperature": 0.01,
+  "search_seconds": 185.9,
+  "evaluated_plans": 315,
+  "proposals": 380,
+  "start_analytical_us": 6776.731,
+  "best_analytical_us": 6278.663,
+  "validated": [
+    {
+      "name": "G*",
+      "analytical_us": 6776.731,
+      "ns3_ok": true,
+      "ns3_jct_us": 12497.455,
+      "ns3_exposed_comm_us": 6470.455,
+      "ns3_wall_s": 581.5,
+      "error": null,
+      "plan": {
+        "topology": "rail",
+        "ar_impl": [
+          "ring",
+          "ring"
+        ],
+        "a2a_impl": [
+          "direct",
+          "direct"
+        ],
+        "splits": 8,
+        "active_chunks": 8,
+        "inter_dim": "baseline",
+        "motifs": {
+          "tp_activation.FWD": 1,
+          "moe_dispatch.FWD": 1,
+          "moe_combine.FWD": 1,
+          "dp_grad_bucket.WG": 1
+        },
+        "priority": {
+          "tp_activation.FWD": 0,
+          "moe_dispatch.FWD": 0,
+          "moe_combine.FWD": 0,
+          "dp_grad_bucket.WG": 0
+        },
+        "enforcer_us": 5
+      }
+    },
+    {
+      "name": "top1",
+      "analytical_us": 6278.663,
+      "ns3_ok": true,
+      "ns3_jct_us": 12397.164,
+      "ns3_exposed_comm_us": 6355.164,
+      "ns3_wall_s": 527.2,
+      "error": null,
+      "plan": {
+        "topology": "rail",
+        "ar_impl": [
+          "direct",
+          "direct"
+        ],
+        "a2a_impl": [
+          "direct",
+          "direct"
+        ],
+        "splits": 16,
+        "active_chunks": 16,
+        "inter_dim": "roundRobin",
+        "motifs": {
+          "tp_activation.FWD": 2,
+          "moe_dispatch.FWD": 2,
+          "moe_combine.FWD": 2,
+          "dp_grad_bucket.WG": 1
+        },
+        "priority": {
+          "tp_activation.FWD": 0,
+          "moe_dispatch.FWD": 0,
+          "moe_combine.FWD": 0,
+          "dp_grad_bucket.WG": 2
+        },
+        "enforcer_us": 5
+      }
+    },
+    {
+      "name": "top2",
+      "analytical_us": 6278.679,
+      "ns3_ok": true,
+      "ns3_jct_us": 12397.037,
+      "ns3_exposed_comm_us": 6350.037,
+      "ns3_wall_s": 525.1,
+      "error": null,
+      "plan": {
+        "topology": "rail",
+        "ar_impl": [
+          "direct",
+          "direct"
+        ],
+        "a2a_impl": [
+          "direct",
+          "direct"
+        ],
+        "splits": 16,
+        "active_chunks": 16,
+        "inter_dim": "roundRobin",
+        "motifs": {
+          "tp_activation.FWD": 1,
+          "moe_dispatch.FWD": 4,
+          "moe_combine.FWD": 2,
+          "dp_grad_bucket.WG": 1
+        },
+        "priority": {
+          "tp_activation.FWD": 0,
+          "moe_dispatch.FWD": 2,
+          "moe_combine.FWD": 0,
+          "dp_grad_bucket.WG": 2
+        },
+        "enforcer_us": 5
+      }
+    },
+    {
+      "name": "top3",
+      "analytical_us": 6278.679,
+      "ns3_ok": true,
+      "ns3_jct_us": 12397.037,
+      "ns3_exposed_comm_us": 6350.037,
+      "ns3_wall_s": 482.2,
+      "error": null,
+      "plan": {
+        "topology": "rail",
+        "ar_impl": [
+          "direct",
+          "direct"
+        ],
+        "a2a_impl": [
+          "direct",
+          "direct4"
+        ],
+        "splits": 16,
+        "active_chunks": 16,
+        "inter_dim": "roundRobin",
+        "motifs": {
+          "tp_activation.FWD": 1,
+          "moe_dispatch.FWD": 4,
+          "moe_combine.FWD": 2,
+          "dp_grad_bucket.WG": 1
+        },
+        "priority": {
+          "tp_activation.FWD": 0,
+          "moe_dispatch.FWD": 2,
+          "moe_combine.FWD": 0,
+          "dp_grad_bucket.WG": 2
+        },
+        "enforcer_us": 5
+      }
+    }
+  ],
+  "best": {
+    "name": "top2",
+    "analytical_us": 6278.679,
+    "ns3_ok": true,
+    "ns3_jct_us": 12397.037,
+    "ns3_exposed_comm_us": 6350.037,
+    "ns3_wall_s": 525.1,
+    "error": null,
+    "plan": {
+      "topology": "rail",
+      "ar_impl": [
+        "direct",
+        "direct"
+      ],
+      "a2a_impl": [
+        "direct",
+        "direct"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "roundRobin",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  }
+}

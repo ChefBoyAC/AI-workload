@@ -1,0 +1,3 @@
+torus  nccl                     AR 64MiB (TP activation)             2692.012
+torus  nccl                     AR 256MiB (DP gradient)              10738.766
+torus  nccl                     A2A 128MiB (MoE dispatch/combine)    7188.363

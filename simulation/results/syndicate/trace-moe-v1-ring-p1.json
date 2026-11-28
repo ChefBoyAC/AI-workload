@@ -1,0 +1,8744 @@
+[
+  {
+    "chain": 31,
+    "iter": 1,
+    "cost_us": 55333.22,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 2,
+    "cost_us": 55329.22,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 3,
+    "cost_us": 55329.22,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 4,
+    "cost_us": 55329.22,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 5,
+    "cost_us": 55329.22,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 6,
+    "cost_us": 55333.22,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 7,
+    "cost_us": 55333.22,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 8,
+    "cost_us": 55331.3,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 9,
+    "cost_us": 55331.3,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 10,
+    "cost_us": 55331.3,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 11,
+    "cost_us": 55331.3,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 12,
+    "cost_us": 55606.88,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 13,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 14,
+    "cost_us": 55606.88,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 15,
+    "cost_us": 55606.88,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 16,
+    "cost_us": 55425.08,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 17,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 18,
+    "cost_us": 55425.08,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 19,
+    "cost_us": 55425.08,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 20,
+    "cost_us": 55333.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 21,
+    "cost_us": 98038.148,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 22,
+    "cost_us": 55333.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 23,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 24,
+    "cost_us": 55334.38,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 25,
+    "cost_us": 55334.38,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 26,
+    "cost_us": 55334.38,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 27,
+    "cost_us": 55335.82,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 28,
+    "cost_us": 55335.82,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 29,
+    "cost_us": 55335.82,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 30,
+    "cost_us": 55335.82,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 31,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 32,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 33,
+    "cost_us": 55334.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 34,
+    "cost_us": 55334.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 35,
+    "cost_us": 55335.38,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 36,
+    "cost_us": 55335.38,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 37,
+    "cost_us": 55337.46,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 38,
+    "cost_us": 55333.46,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 39,
+    "cost_us": 55333.46,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 40,
+    "cost_us": 55333.46,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 1,
+    "cost_us": 55332.5,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 2,
+    "cost_us": 55332.5,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 3,
+    "cost_us": 55333.26,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 4,
+    "cost_us": 55334.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 5,
+    "cost_us": 55334.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 6,
+    "cost_us": 55426.44,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 7,
+    "cost_us": 55426.44,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 8,
+    "cost_us": 55428.64,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 9,
+    "cost_us": 55427.32,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 10,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 11,
+    "cost_us": 55335.46,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 12,
+    "cost_us": 55427.32,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 13,
+    "cost_us": 55427.32,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 14,
+    "cost_us": 55427.32,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 15,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 16,
+    "cost_us": 55337.5,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 17,
+    "cost_us": 55337.5,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 18,
+    "cost_us": 55337.9,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 19,
+    "cost_us": 55337.9,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 20,
+    "cost_us": 55334.86,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 21,
+    "cost_us": 55334.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 22,
+    "cost_us": 55330.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 23,
+    "cost_us": 98034.668,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 24,
+    "cost_us": 55601.48,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 25,
+    "cost_us": 55601.48,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 26,
+    "cost_us": 55325.9,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 27,
+    "cost_us": 55325.9,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 28,
+    "cost_us": 55414.4,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 29,
+    "cost_us": 55414.4,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 30,
+    "cost_us": 55965.56,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 31,
+    "cost_us": 55958.92,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 32,
+    "cost_us": 55591.48,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 33,
+    "cost_us": 55585.36,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 34,
+    "cost_us": 55326.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 35,
+    "cost_us": 55326.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 36,
+    "cost_us": 55326.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 37,
+    "cost_us": 55418.44,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 38,
+    "cost_us": 55418.8,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 39,
+    "cost_us": 76930.192,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 40,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 41,
+    "cost_us": 55418.88,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 42,
+    "cost_us": 55418.88,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 43,
+    "cost_us": 55602.6,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 44,
+    "cost_us": 55602.72,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 45,
+    "cost_us": 55332.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 46,
+    "cost_us": 55332.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 47,
+    "cost_us": 55333.18,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 48,
+    "cost_us": 55333.18,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 49,
+    "cost_us": 55333.18,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 50,
+    "cost_us": 55331.74,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 51,
+    "cost_us": 55955.92,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 52,
+    "cost_us": 55421.56,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 53,
+    "cost_us": 55422.88,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 1,
+    "cost_us": 55332.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 2,
+    "cost_us": 55422.64,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 3,
+    "cost_us": 76942.509,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 4,
+    "cost_us": 55422.64,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 5,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 6,
+    "cost_us": 55422.64,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 7,
+    "cost_us": 55602.04,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 8,
+    "cost_us": 55602.64,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 9,
+    "cost_us": 75653.952,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 10,
+    "cost_us": 55596.52,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 11,
+    "cost_us": 55602.64,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 12,
+    "cost_us": 55602.64,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 13,
+    "cost_us": 75653.952,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 14,
+    "cost_us": 55418.92,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 15,
+    "cost_us": 55419.52,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 16,
+    "cost_us": 55419.52,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 17,
+    "cost_us": 55418.48,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 18,
+    "cost_us": 55602.2,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 19,
+    "cost_us": 55602.2,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 20,
+    "cost_us": 55423.28,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 21,
+    "cost_us": 55334.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 22,
+    "cost_us": 55334.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 23,
+    "cost_us": 55334.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 24,
+    "cost_us": 55330.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 25,
+    "cost_us": 55330.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 26,
+    "cost_us": 55330.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 27,
+    "cost_us": 55331.38,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 28,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 29,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 30,
+    "cost_us": 55331.38,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 31,
+    "cost_us": 55329.46,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 32,
+    "cost_us": 55329.46,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 33,
+    "cost_us": 55329.46,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 34,
+    "cost_us": 55592.08,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 35,
+    "cost_us": 76980.15,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 36,
+    "cost_us": 55329.46,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 37,
+    "cost_us": 55331.54,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 38,
+    "cost_us": 55331.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 39,
+    "cost_us": 55331.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 40,
+    "cost_us": 55331.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 41,
+    "cost_us": 76982.29,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 42,
+    "cost_us": 55331.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 43,
+    "cost_us": 55331.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 44,
+    "cost_us": 55331.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 45,
+    "cost_us": 55331.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 46,
+    "cost_us": 55331.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 47,
+    "cost_us": 55330.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 48,
+    "cost_us": 55595.12,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 49,
+    "cost_us": 55595.12,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 50,
+    "cost_us": 55599.68,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 51,
+    "cost_us": 55415.96,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 52,
+    "cost_us": 55415.44,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 53,
+    "cost_us": 55415.44,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 54,
+    "cost_us": 55599.16,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 55,
+    "cost_us": 55599.16,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 56,
+    "cost_us": 55598.72,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 57,
+    "cost_us": 55417.88,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 58,
+    "cost_us": 55598.72,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 59,
+    "cost_us": 55417.8,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 60,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 61,
+    "cost_us": 55330.5,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 62,
+    "cost_us": 55329.3,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 63,
+    "cost_us": 55329.74,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 64,
+    "cost_us": 55329.74,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 65,
+    "cost_us": 55421.6,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 66,
+    "cost_us": 55329.74,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 67,
+    "cost_us": 55421.6,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 68,
+    "cost_us": 55329.74,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 69,
+    "cost_us": 55329.74,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 70,
+    "cost_us": 55329.74,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 71,
+    "cost_us": 55329.74,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 72,
+    "cost_us": 55421.6,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 73,
+    "cost_us": 55329.74,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 74,
+    "cost_us": 55329.22,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 75,
+    "cost_us": 55419.16,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 76,
+    "cost_us": 55421.08,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 77,
+    "cost_us": 55421.84,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 78,
+    "cost_us": 55421.84,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 79,
+    "cost_us": 97402.676,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 80,
+    "cost_us": 55422.92,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 81,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 82,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 83,
+    "cost_us": 55331.06,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 84,
+    "cost_us": 55330.62,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 85,
+    "cost_us": 55332.3,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 86,
+    "cost_us": 55594.68,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 87,
+    "cost_us": 55962.12,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 88,
+    "cost_us": 55594.68,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 89,
+    "cost_us": 55330.62,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 90,
+    "cost_us": 55330.62,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 91,
+    "cost_us": 76993.238,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 92,
+    "cost_us": 55330.62,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 93,
+    "cost_us": 55411.92,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 94,
+    "cost_us": 55417.52,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 95,
+    "cost_us": 55418.92,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 96,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 97,
+    "cost_us": 55421.08,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 98,
+    "cost_us": 55331.14,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 99,
+    "cost_us": 55332.26,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 100,
+    "cost_us": 55332.26,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 101,
+    "cost_us": 55336.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 102,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 103,
+    "cost_us": 55336.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 104,
+    "cost_us": 55336.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 105,
+    "cost_us": 55606.88,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 106,
+    "cost_us": 55424.12,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 107,
+    "cost_us": 55424.12,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 108,
+    "cost_us": 55424.12,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 109,
+    "cost_us": 55424.12,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 110,
+    "cost_us": 55424.12,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 111,
+    "cost_us": 55424.12,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 112,
+    "cost_us": 55424.12,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 113,
+    "cost_us": 55424.12,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 114,
+    "cost_us": 97167.292,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 115,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 116,
+    "cost_us": 55424.12,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 117,
+    "cost_us": 55336.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 118,
+    "cost_us": 55334.5,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 119,
+    "cost_us": 55333.9,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 120,
+    "cost_us": 55333.9,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 121,
+    "cost_us": 55333.9,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 122,
+    "cost_us": 55333.9,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 123,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 124,
+    "cost_us": 55333.9,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 125,
+    "cost_us": 55333.9,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 126,
+    "cost_us": 55333.9,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 127,
+    "cost_us": 55968.76,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 128,
+    "cost_us": 55968.76,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 129,
+    "cost_us": 55968.76,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 130,
+    "cost_us": 55968.76,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 131,
+    "cost_us": 55968.76,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 132,
+    "cost_us": 55968.76,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 133,
+    "cost_us": 55605.16,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 134,
+    "cost_us": 55604.8,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 135,
+    "cost_us": 55334.5,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 136,
+    "cost_us": 55336.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 137,
+    "cost_us": 55340.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 138,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 139,
+    "cost_us": 55610.88,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 140,
+    "cost_us": 55336.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 141,
+    "cost_us": 55334.5,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 142,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 143,
+    "cost_us": 55334.5,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 144,
+    "cost_us": 55334.5,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 145,
+    "cost_us": 55334.5,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 146,
+    "cost_us": 97932.972,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 147,
+    "cost_us": 55334.5,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 148,
+    "cost_us": 55331.14,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 149,
+    "cost_us": 55331.14,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 1,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 2,
+    "cost_us": 55328.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 3,
+    "cost_us": 55330.26,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 4,
+    "cost_us": 77279.387,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 5,
+    "cost_us": 55328.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 6,
+    "cost_us": 55332.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 7,
+    "cost_us": 55332.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 8,
+    "cost_us": 55332.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 9,
+    "cost_us": 55332.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 10,
+    "cost_us": 55332.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 11,
+    "cost_us": 55332.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 12,
+    "cost_us": 55332.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 13,
+    "cost_us": 55332.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 14,
+    "cost_us": 55331.02,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 15,
+    "cost_us": 55334.98,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 16,
+    "cost_us": 55334.98,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 17,
+    "cost_us": 55334.18,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 18,
+    "cost_us": 55331.9,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 19,
+    "cost_us": 55331.9,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 20,
+    "cost_us": 55333.98,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 21,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 22,
+    "cost_us": 55333.98,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 23,
+    "cost_us": 55333.98,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 24,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 25,
+    "cost_us": 55333.98,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 26,
+    "cost_us": 55334.34,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 27,
+    "cost_us": 55334.34,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 28,
+    "cost_us": 55597.56,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 29,
+    "cost_us": 55597.56,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 30,
+    "cost_us": 55591.44,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 31,
+    "cost_us": 55334.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 32,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 33,
+    "cost_us": 55591.44,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 34,
+    "cost_us": 55334.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 35,
+    "cost_us": 55591.44,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 36,
+    "cost_us": 55330.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 37,
+    "cost_us": 55330.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 38,
+    "cost_us": 55330.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 39,
+    "cost_us": 55330.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 40,
+    "cost_us": 55330.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "moe_dispatch.FWD": 8,
+        "moe_combine.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  }
+]

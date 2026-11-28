@@ -1,0 +1,35 @@
+[validate] G*: analytical=14761.14 ns3=16416.309 ok=True (256s)
+[validate] top1: analytical=14757.9 ns3=16371.78 ok=True (211s)
+[validate] top2: analytical=14758.14 ns3=16413.309 ok=True (201s)
+[validate] top3: analytical=14758.38 ns3=16487.313 ok=True (178s)
+{"config": "llm-v1-ring-p1", "evaluated_plans": 129, "start_analytical_us": 14761.14, "best_analytical_us": 14757.9}
+BEST: {
+ "name": "top1",
+ "analytical_us": 14757.9,
+ "ns3_ok": true,
+ "ns3_jct_us": 16371.78,
+ "ns3_exposed_comm_us": 13358.78,
+ "ns3_wall_s": 211.3,
+ "error": null,
+ "plan": {
+  "topology": "ring",
+  "ar_impl": [
+   "ring"
+  ],
+  "a2a_impl": [
+   "ring"
+  ],
+  "splits": 16,
+  "active_chunks": 16,
+  "inter_dim": "baseline",
+  "motifs": {
+   "tp_activation.FWD": 1,
+   "dp_grad_bucket.WG": 1
+  },
+  "priority": {
+   "tp_activation.FWD": 1,
+   "dp_grad_bucket.WG": 2
+  },
+  "enforcer_us": 5
+ }
+}

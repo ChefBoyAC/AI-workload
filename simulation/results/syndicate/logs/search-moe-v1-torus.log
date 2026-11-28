@@ -1,0 +1,44 @@
+[validate] G*: analytical=9171.465 ns3=33889.566 ok=True (460s)
+[validate] top1: analytical=7331.262 ns3=28160.802 ok=True (522s)
+[validate] top2: analytical=7337.422 ns3=28169.482 ok=True (627s)
+[validate] top3: analytical=7337.422 ns3=28169.482 ok=True (441s)
+[validate] top4: analytical=7340.56 ns3=28182.807 ok=True (389s)
+{"config": "moe-v1-torus-p1", "evaluated_plans": 240, "start_analytical_us": 9171.465, "best_analytical_us": 7331.262}
+BEST: {
+ "name": "top1",
+ "analytical_us": 7331.262,
+ "ns3_ok": true,
+ "ns3_jct_us": 28160.802,
+ "ns3_exposed_comm_us": 22133.802,
+ "ns3_wall_s": 521.9,
+ "error": null,
+ "plan": {
+  "topology": "torus",
+  "ar_impl": [
+   "ring",
+   "ring",
+   "ring"
+  ],
+  "a2a_impl": [
+   "ring",
+   "ring",
+   "ring"
+  ],
+  "splits": 32,
+  "active_chunks": 16,
+  "inter_dim": "roundRobin",
+  "motifs": {
+   "tp_activation.FWD": 1,
+   "moe_dispatch.FWD": 1,
+   "moe_combine.FWD": 1,
+   "dp_grad_bucket.WG": 1
+  },
+  "priority": {
+   "tp_activation.FWD": 1,
+   "moe_dispatch.FWD": 1,
+   "moe_combine.FWD": 2,
+   "dp_grad_bucket.WG": 0
+  },
+  "enforcer_us": 5
+ }
+}

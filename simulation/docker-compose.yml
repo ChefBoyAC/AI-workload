@@ -27,8 +27,7 @@ x-astra-sim-common: &astra-sim-common
   environment: &astra-env
     GENERATE: ${GENERATE:-1}
     SCHEDULER: ${SCHEDULER:-nccl}
-    SYNDICATE_MOTIFS: ${SYNDICATE_MOTIFS:-4}
-    SYNDICATE_MOTIF_DELAY_NS: ${SYNDICATE_MOTIF_DELAY_NS:-1000}
+    PASSES: ${PASSES:-1}
     BACKEND: ${BACKEND:-ns3}
     ASTRA_SIM_HOME: /opt/astra-sim
     PYTHONPATH: /workspace

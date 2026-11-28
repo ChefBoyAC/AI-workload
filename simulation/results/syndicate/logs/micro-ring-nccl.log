@@ -1,0 +1,3 @@
+ring   nccl                     AR 64MiB (TP activation)             2686.237
+ring   nccl                     AR 256MiB (DP gradient)              10658.318
+ring   nccl                     A2A 128MiB (MoE dispatch/combine)    21250.534

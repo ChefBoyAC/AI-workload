@@ -8,16 +8,16 @@ Merged from branches: `arianne-ring` (Ring), `simulation` (Rail), `torus` (Torus
 
 **Network backend for every cell (including baseline): ns-3.** Scheduler columns only swap `system.json`.
 
-| AI Workload | Workload Config ID | Topology | Baseline | NCCL |
-|---|---|---|---|---|
-| LLM | LLM-v1 | Torus | `experiments/llm-v1-torus` | `schedulers/nccl/torus.json` |
-| LLM | LLM-v1 | Ring | `experiments/llm-v1-ring` | `schedulers/nccl/ring.json` |
-| LLM | LLM-v1 | Rail | `experiments/llm-v1-rail` | `schedulers/nccl/rail.json` |
-| MoE | MoE-v1 | Torus | `experiments/moe-v1-torus` | `schedulers/nccl/torus.json` |
-| MoE | MoE-v1 | Ring | `experiments/moe-v1-ring` | `schedulers/nccl/ring.json` |
-| MoE | MoE-v1 | Rail | `experiments/moe-v1-rail` | `schedulers/nccl/rail.json` |
+| AI Workload | Workload Config ID | Topology | Baseline | NCCL | SYNDICATE |
+|---|---|---|---|---|---|
+| LLM | LLM-v1 | Torus | `experiments/llm-v1-torus` | `schedulers/nccl/torus.json` | `schedulers/syndicate/plans/llm-v1-torus-p1.json` |
+| LLM | LLM-v1 | Ring | `experiments/llm-v1-ring` | `schedulers/nccl/ring.json` | `schedulers/syndicate/plans/llm-v1-ring-p1.json` |
+| LLM | LLM-v1 | Rail | `experiments/llm-v1-rail` | `schedulers/nccl/rail.json` | `schedulers/syndicate/plans/llm-v1-rail-p1.json` |
+| MoE | MoE-v1 | Torus | `experiments/moe-v1-torus` | `schedulers/nccl/torus.json` | `schedulers/syndicate/plans/moe-v1-torus-p1.json` |
+| MoE | MoE-v1 | Ring | `experiments/moe-v1-ring` | `schedulers/nccl/ring.json` | `schedulers/syndicate/plans/moe-v1-ring-p1.json` |
+| MoE | MoE-v1 | Rail | `experiments/moe-v1-rail` | `schedulers/nccl/rail.json` | `schedulers/syndicate/plans/moe-v1-rail-p1.json` |
 
-Cadent Flow / SYNDICATE / TACCL / ByteScheduler are **out of scope** here (placeholders in the spreadsheet only) but will also run on the same ns-3 fabrics under `backends/ns3/`.
+SYNDICATE: see `schedulers/syndicate/README.md` (`SCHEDULER=syndicate`). Cadent Flow / TACCL / ByteScheduler are **out of scope** here (placeholders in the spreadsheet only) but will also run on the same ns-3 fabrics under `backends/ns3/`.
 
 ## Layout
 

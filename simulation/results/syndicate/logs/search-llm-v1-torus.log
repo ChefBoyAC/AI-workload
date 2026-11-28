@@ -1,0 +1,40 @@
+[validate] G*: analytical=4570.145 ns3=16462.132 ok=True (239s)
+[validate] top1: analytical=3650.11 ns3=13658.444 ok=True (246s)
+[validate] top2: analytical=3650.11 ns3=13658.444 ok=True (195s)
+[validate] top3: analytical=3650.11 ns3=13658.444 ok=True (333s)
+[validate] top4: analytical=3650.11 ns3=13658.444 ok=True (388s)
+{"config": "llm-v1-torus-p1", "evaluated_plans": 235, "start_analytical_us": 4570.145, "best_analytical_us": 3650.11}
+BEST: {
+ "name": "top1",
+ "analytical_us": 3650.11,
+ "ns3_ok": true,
+ "ns3_jct_us": 13658.444,
+ "ns3_exposed_comm_us": 10645.444,
+ "ns3_wall_s": 246.2,
+ "error": null,
+ "plan": {
+  "topology": "torus",
+  "ar_impl": [
+   "ring",
+   "ring",
+   "ring"
+  ],
+  "a2a_impl": [
+   "ring",
+   "ring",
+   "ring"
+  ],
+  "splits": 32,
+  "active_chunks": 16,
+  "inter_dim": "offlineGreedy",
+  "motifs": {
+   "tp_activation.FWD": 1,
+   "dp_grad_bucket.WG": 1
+  },
+  "priority": {
+   "tp_activation.FWD": 0,
+   "dp_grad_bucket.WG": 2
+  },
+  "enforcer_us": 5
+ }
+}

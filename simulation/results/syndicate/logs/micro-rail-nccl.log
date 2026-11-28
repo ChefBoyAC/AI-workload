@@ -1,0 +1,3 @@
+rail   nccl                     AR 64MiB (TP activation)             557.13
+rail   nccl                     AR 256MiB (DP gradient)              2212.279
+rail   nccl                     A2A 128MiB (MoE dispatch/combine)    1830.12

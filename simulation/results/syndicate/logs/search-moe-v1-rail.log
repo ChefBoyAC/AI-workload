@@ -1,0 +1,41 @@
+[validate] G*: analytical=6776.731 ns3=12497.455 ok=True (581s)
+[validate] top1: analytical=6278.663 ns3=12397.164 ok=True (527s)
+[validate] top2: analytical=6278.679 ns3=12397.037 ok=True (525s)
+[validate] top3: analytical=6278.679 ns3=12397.037 ok=True (482s)
+{"config": "moe-v1-rail-p1", "evaluated_plans": 315, "start_analytical_us": 6776.731, "best_analytical_us": 6278.663}
+BEST: {
+ "name": "top2",
+ "analytical_us": 6278.679,
+ "ns3_ok": true,
+ "ns3_jct_us": 12397.037,
+ "ns3_exposed_comm_us": 6350.037,
+ "ns3_wall_s": 525.1,
+ "error": null,
+ "plan": {
+  "topology": "rail",
+  "ar_impl": [
+   "direct",
+   "direct"
+  ],
+  "a2a_impl": [
+   "direct",
+   "direct"
+  ],
+  "splits": 16,
+  "active_chunks": 16,
+  "inter_dim": "roundRobin",
+  "motifs": {
+   "tp_activation.FWD": 1,
+   "moe_dispatch.FWD": 4,
+   "moe_combine.FWD": 2,
+   "dp_grad_bucket.WG": 1
+  },
+  "priority": {
+   "tp_activation.FWD": 0,
+   "moe_dispatch.FWD": 2,
+   "moe_combine.FWD": 0,
+   "dp_grad_bucket.WG": 2
+  },
+  "enforcer_us": 5
+ }
+}

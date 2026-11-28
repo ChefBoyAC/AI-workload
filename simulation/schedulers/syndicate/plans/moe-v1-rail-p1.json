@@ -1,0 +1,27 @@
+{
+  "topology": "rail",
+  "ar_impl": [
+    "direct",
+    "direct"
+  ],
+  "a2a_impl": [
+    "direct",
+    "direct"
+  ],
+  "splits": 16,
+  "active_chunks": 16,
+  "inter_dim": "roundRobin",
+  "motifs": {
+    "tp_activation.FWD": 1,
+    "moe_dispatch.FWD": 4,
+    "moe_combine.FWD": 2,
+    "dp_grad_bucket.WG": 1
+  },
+  "priority": {
+    "tp_activation.FWD": 0,
+    "moe_dispatch.FWD": 2,
+    "moe_combine.FWD": 0,
+    "dp_grad_bucket.WG": 2
+  },
+  "enforcer_us": 5
+}

@@ -1,0 +1,45 @@
+{
+  "topology": "rail",
+  "label": "nccl",
+  "backend": "ns3",
+  "plan": {
+    "topology": "rail",
+    "ar_impl": [
+      "ring",
+      "ring"
+    ],
+    "a2a_impl": [
+      "direct",
+      "direct"
+    ],
+    "splits": 8,
+    "active_chunks": 8,
+    "inter_dim": "baseline",
+    "motifs": {},
+    "priority": {},
+    "enforcer_us": 0
+  },
+  "rows": [
+    {
+      "case": "AR 64MiB (TP activation)",
+      "time_us": 557.13,
+      "busbw_GBps": 120.45,
+      "ok": true,
+      "error": null
+    },
+    {
+      "case": "AR 256MiB (DP gradient)",
+      "time_us": 2212.279,
+      "busbw_GBps": 121.34,
+      "ok": true,
+      "error": null
+    },
+    {
+      "case": "A2A 128MiB (MoE dispatch/combine)",
+      "time_us": 1830.12,
+      "busbw_GBps": 73.34,
+      "ok": true,
+      "error": null
+    }
+  ]
+}

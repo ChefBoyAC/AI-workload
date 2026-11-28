@@ -1,0 +1,129 @@
+{
+  "config": "llm-v1-torus-p1",
+  "rows": [
+    {
+      "variant": "chunking",
+      "jct_us": 13661.444,
+      "exposed_comm_us": 10648.444,
+      "ok": true,
+      "plan": {
+        "topology": "torus",
+        "ar_impl": [
+          "ring",
+          "ring",
+          "ring"
+        ],
+        "a2a_impl": [
+          "ring",
+          "ring",
+          "ring"
+        ],
+        "splits": 32,
+        "active_chunks": 16,
+        "inter_dim": "baseline",
+        "motifs": {
+          "tp_activation.FWD": 1,
+          "dp_grad_bucket.WG": 1
+        },
+        "priority": {
+          "tp_activation.FWD": 0,
+          "dp_grad_bucket.WG": 0
+        },
+        "enforcer_us": 5
+      }
+    },
+    {
+      "variant": "inter_dim",
+      "jct_us": 16462.132,
+      "exposed_comm_us": 13449.132,
+      "ok": true,
+      "plan": {
+        "topology": "torus",
+        "ar_impl": [
+          "ring",
+          "ring",
+          "ring"
+        ],
+        "a2a_impl": [
+          "ring",
+          "ring",
+          "ring"
+        ],
+        "splits": 8,
+        "active_chunks": 8,
+        "inter_dim": "offlineGreedy",
+        "motifs": {
+          "tp_activation.FWD": 1,
+          "dp_grad_bucket.WG": 1
+        },
+        "priority": {
+          "tp_activation.FWD": 0,
+          "dp_grad_bucket.WG": 0
+        },
+        "enforcer_us": 5
+      }
+    },
+    {
+      "variant": "motifs+order",
+      "jct_us": 16459.132,
+      "exposed_comm_us": 13446.132,
+      "ok": true,
+      "plan": {
+        "topology": "torus",
+        "ar_impl": [
+          "ring",
+          "ring",
+          "ring"
+        ],
+        "a2a_impl": [
+          "ring",
+          "ring",
+          "ring"
+        ],
+        "splits": 8,
+        "active_chunks": 8,
+        "inter_dim": "baseline",
+        "motifs": {
+          "tp_activation.FWD": 1,
+          "dp_grad_bucket.WG": 1
+        },
+        "priority": {
+          "tp_activation.FWD": 0,
+          "dp_grad_bucket.WG": 2
+        },
+        "enforcer_us": 5
+      }
+    },
+    {
+      "variant": "no_enforcer_best",
+      "jct_us": 13651.444,
+      "exposed_comm_us": 10648.444,
+      "ok": true,
+      "plan": {
+        "topology": "torus",
+        "ar_impl": [
+          "ring",
+          "ring",
+          "ring"
+        ],
+        "a2a_impl": [
+          "ring",
+          "ring",
+          "ring"
+        ],
+        "splits": 32,
+        "active_chunks": 16,
+        "inter_dim": "offlineGreedy",
+        "motifs": {
+          "tp_activation.FWD": 1,
+          "dp_grad_bucket.WG": 1
+        },
+        "priority": {
+          "tp_activation.FWD": 0,
+          "dp_grad_bucket.WG": 2
+        },
+        "enforcer_us": 0
+      }
+    }
+  ]
+}

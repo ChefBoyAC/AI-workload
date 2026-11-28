@@ -1,0 +1,4916 @@
+[
+  {
+    "chain": 31,
+    "iter": 1,
+    "cost_us": 14761.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 2,
+    "cost_us": 14758.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 3,
+    "cost_us": 14758.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 4,
+    "cost_us": 14761.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 5,
+    "cost_us": 14758.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 6,
+    "cost_us": 14761.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 7,
+    "cost_us": 14761.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 8,
+    "cost_us": 14761.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 9,
+    "cost_us": 14758.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 10,
+    "cost_us": 14758.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 11,
+    "cost_us": 14758.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 12,
+    "cost_us": 14850.28,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 13,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 14,
+    "cost_us": 14850.28,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 15,
+    "cost_us": 14850.28,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 16,
+    "cost_us": 14789.04,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 17,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 18,
+    "cost_us": 14789.04,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 19,
+    "cost_us": 14789.04,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 20,
+    "cost_us": 14758.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 21,
+    "cost_us": 57464.228,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 22,
+    "cost_us": 14761.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 23,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 24,
+    "cost_us": 14762.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 25,
+    "cost_us": 14762.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 26,
+    "cost_us": 14762.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 27,
+    "cost_us": 14764.02,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 28,
+    "cost_us": 14764.02,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 29,
+    "cost_us": 14764.02,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 30,
+    "cost_us": 14764.02,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 31,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 32,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 33,
+    "cost_us": 14762.98,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 34,
+    "cost_us": 14762.98,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 35,
+    "cost_us": 14762.18,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 36,
+    "cost_us": 14762.18,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 37,
+    "cost_us": 14765.06,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 38,
+    "cost_us": 14762.06,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 39,
+    "cost_us": 14762.06,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 31,
+    "iter": 40,
+    "cost_us": 14762.06,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 1,
+    "cost_us": 14761.66,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 2,
+    "cost_us": 14761.66,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 3,
+    "cost_us": 14764.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 4,
+    "cost_us": 14761.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 5,
+    "cost_us": 14761.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 6,
+    "cost_us": 14792.56,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 7,
+    "cost_us": 14761.94,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 8,
+    "cost_us": 14763.62,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 9,
+    "cost_us": 14763.34,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 10,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 11,
+    "cost_us": 14763.34,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 12,
+    "cost_us": 14793.96,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 13,
+    "cost_us": 14793.96,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 14,
+    "cost_us": 14793.96,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 15,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 16,
+    "cost_us": 14764.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 17,
+    "cost_us": 14764.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 18,
+    "cost_us": 14764.82,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 19,
+    "cost_us": 14764.82,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 20,
+    "cost_us": 14761.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 21,
+    "cost_us": 14761.38,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 22,
+    "cost_us": 14758.38,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 23,
+    "cost_us": 57762.152,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 24,
+    "cost_us": 14849.76,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 25,
+    "cost_us": 14849.76,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 26,
+    "cost_us": 14757.9,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 27,
+    "cost_us": 14757.9,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 28,
+    "cost_us": 14788.04,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 29,
+    "cost_us": 14788.04,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 30,
+    "cost_us": 14971.76,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 31,
+    "cost_us": 14972.36,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 32,
+    "cost_us": 14849.88,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 33,
+    "cost_us": 14850.48,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 34,
+    "cost_us": 14760.54,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 35,
+    "cost_us": 14760.54,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 36,
+    "cost_us": 14760.54,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 37,
+    "cost_us": 14789.24,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 38,
+    "cost_us": 14789.12,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 39,
+    "cost_us": 36049.993,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 40,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 41,
+    "cost_us": 14789.04,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 42,
+    "cost_us": 14789.04,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 43,
+    "cost_us": 14850.28,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 44,
+    "cost_us": 14850.4,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 45,
+    "cost_us": 14760.22,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 46,
+    "cost_us": 14760.22,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 47,
+    "cost_us": 14761.82,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 48,
+    "cost_us": 14761.82,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 49,
+    "cost_us": 14764.82,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 8
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 50,
+    "cost_us": 14761.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 51,
+    "cost_us": 14974.32,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 52,
+    "cost_us": 14792.04,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 32,
+    "iter": 53,
+    "cost_us": 14791.76,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 4,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 1,
+    "cost_us": 14761.14,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 2,
+    "cost_us": 14791.52,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 3,
+    "cost_us": 36313.149,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 4,
+    "cost_us": 14791.52,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 5,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 6,
+    "cost_us": 14791.52,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 7,
+    "cost_us": 14852.28,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 8,
+    "cost_us": 14852.88,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 9,
+    "cost_us": 34907.712,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 10,
+    "cost_us": 14851.84,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 11,
+    "cost_us": 14852.28,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 12,
+    "cost_us": 14852.28,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 13,
+    "cost_us": 34817.196,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 14,
+    "cost_us": 14791.04,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 15,
+    "cost_us": 14791.64,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 16,
+    "cost_us": 14791.64,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 17,
+    "cost_us": 14790.6,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 18,
+    "cost_us": 14851.84,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 19,
+    "cost_us": 14851.84,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 20,
+    "cost_us": 14791.56,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 21,
+    "cost_us": 14761.66,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 22,
+    "cost_us": 14761.66,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 23,
+    "cost_us": 14761.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 24,
+    "cost_us": 14758.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 25,
+    "cost_us": 14758.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 26,
+    "cost_us": 14758.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 27,
+    "cost_us": 14759.98,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 28,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 29,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 30,
+    "cost_us": 14759.98,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 31,
+    "cost_us": 14759.98,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 32,
+    "cost_us": 14759.98,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 33,
+    "cost_us": 14759.98,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 34,
+    "cost_us": 14849.44,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 35,
+    "cost_us": 36412.05,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 36,
+    "cost_us": 14759.98,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 37,
+    "cost_us": 14761.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 38,
+    "cost_us": 14760.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 39,
+    "cost_us": 14760.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 40,
+    "cost_us": 14760.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 41,
+    "cost_us": 36652.721,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 42,
+    "cost_us": 14760.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 43,
+    "cost_us": 14760.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 44,
+    "cost_us": 14760.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 45,
+    "cost_us": 14760.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 46,
+    "cost_us": 14760.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 47,
+    "cost_us": 14761.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 48,
+    "cost_us": 14851.52,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 33,
+    "iter": 49,
+    "cost_us": 14851.52,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 2
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 1,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 2,
+    "cost_us": 14758.14,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 3,
+    "cost_us": 14759.46,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 4,
+    "cost_us": 36709.467,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "doubleBinaryTree"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 5,
+    "cost_us": 14758.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 6,
+    "cost_us": 14761.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 7,
+    "cost_us": 14761.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 8,
+    "cost_us": 14761.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 9,
+    "cost_us": 14758.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 10,
+    "cost_us": 14758.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 11,
+    "cost_us": 14758.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 12,
+    "cost_us": 14758.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 13,
+    "cost_us": 14758.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 14,
+    "cost_us": 14758.42,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 15,
+    "cost_us": 14758.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 16,
+    "cost_us": 14758.78,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 17,
+    "cost_us": 14759.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 18,
+    "cost_us": 14759.46,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 19,
+    "cost_us": 14762.46,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 4,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 20,
+    "cost_us": 14763.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 21,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 2,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 22,
+    "cost_us": 14763.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 23,
+    "cost_us": 14763.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 24,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 25,
+    "cost_us": 14763.58,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 26,
+    "cost_us": 14764.66,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 27,
+    "cost_us": 14764.66,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 28,
+    "cost_us": 14854.96,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 29,
+    "cost_us": 14854.96,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 30,
+    "cost_us": 14855.56,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 31,
+    "cost_us": 14766.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 32,
+    "cost_us": Infinity,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "halvingDoubling"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 33,
+    "cost_us": 14855.56,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 1,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 34,
+    "cost_us": 14766.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 35,
+    "cost_us": 14855.56,
+    "accepted": false,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 32,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 36,
+    "cost_us": 14763.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 37,
+    "cost_us": 14763.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 38,
+    "cost_us": 14763.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 16,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 39,
+    "cost_us": 14763.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 1
+      },
+      "enforcer_us": 5
+    }
+  },
+  {
+    "chain": 34,
+    "iter": 40,
+    "cost_us": 14766.1,
+    "accepted": true,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 4,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 8,
+        "dp_grad_bucket.WG": 4
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "dp_grad_bucket.WG": 0
+      },
+      "enforcer_us": 5
+    }
+  }
+]

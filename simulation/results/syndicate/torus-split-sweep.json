@@ -1,0 +1,14 @@
+{
+  "config": "llm-v1-torus-p1",
+  "backend": "ns3",
+  "note": "Start plan (NCCL knobs + 5 us enforcer); only preferred-dataset-splits / active-chunks changed.",
+  "rows": [
+    {"splits": 8,  "active_chunks": 8,  "jct_us": 16462.132},
+    {"splits": 8,  "active_chunks": 16, "jct_us": 16462.132},
+    {"splits": 16, "active_chunks": 16, "jct_us": 16424.102},
+    {"splits": 24, "active_chunks": 8,  "jct_us": 13931.652},
+    {"splits": 32, "active_chunks": 8,  "jct_us": 13735.552},
+    {"splits": 32, "active_chunks": 16, "jct_us": 13661.444},
+    {"splits": 64, "active_chunks": 8,  "jct_us": 13829.478}
+  ]
+}

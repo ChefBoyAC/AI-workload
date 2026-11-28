@@ -1,0 +1,23 @@
+{
+  "topology": "rail",
+  "ar_impl": [
+    "direct",
+    "direct"
+  ],
+  "a2a_impl": [
+    "direct2",
+    "direct2"
+  ],
+  "splits": 16,
+  "active_chunks": 16,
+  "inter_dim": "roundRobin",
+  "motifs": {
+    "tp_activation.FWD": 4,
+    "dp_grad_bucket.WG": 1
+  },
+  "priority": {
+    "tp_activation.FWD": 2,
+    "dp_grad_bucket.WG": 2
+  },
+  "enforcer_us": 5
+}

@@ -1,0 +1,187 @@
+{
+  "config": "moe-v1-ring-p1",
+  "workload": "moe-v1",
+  "topology": "ring",
+  "passes": 1,
+  "enforcer_us": 5,
+  "chains": 4,
+  "iters": 150,
+  "temperature": 0.01,
+  "search_seconds": 172.3,
+  "evaluated_plans": 212,
+  "proposals": 282,
+  "start_analytical_us": 55332.94,
+  "best_analytical_us": 55325.9,
+  "validated": [
+    {
+      "name": "G*",
+      "analytical_us": 55332.94,
+      "ns3_ok": true,
+      "ns3_jct_us": 62048.885,
+      "ns3_exposed_comm_us": 56021.885,
+      "ns3_wall_s": 887.7,
+      "error": null,
+      "plan": {
+        "topology": "ring",
+        "ar_impl": [
+          "ring"
+        ],
+        "a2a_impl": [
+          "ring"
+        ],
+        "splits": 8,
+        "active_chunks": 8,
+        "inter_dim": "baseline",
+        "motifs": {
+          "tp_activation.FWD": 1,
+          "moe_dispatch.FWD": 1,
+          "moe_combine.FWD": 1,
+          "dp_grad_bucket.WG": 1
+        },
+        "priority": {
+          "tp_activation.FWD": 0,
+          "moe_dispatch.FWD": 0,
+          "moe_combine.FWD": 0,
+          "dp_grad_bucket.WG": 0
+        },
+        "enforcer_us": 5
+      }
+    },
+    {
+      "name": "top1",
+      "analytical_us": 55325.9,
+      "ns3_ok": true,
+      "ns3_jct_us": 62153.855,
+      "ns3_exposed_comm_us": 56116.855,
+      "ns3_wall_s": 775.0,
+      "error": null,
+      "plan": {
+        "topology": "ring",
+        "ar_impl": [
+          "ring"
+        ],
+        "a2a_impl": [
+          "ring"
+        ],
+        "splits": 16,
+        "active_chunks": 16,
+        "inter_dim": "baseline",
+        "motifs": {
+          "tp_activation.FWD": 2,
+          "moe_dispatch.FWD": 1,
+          "moe_combine.FWD": 2,
+          "dp_grad_bucket.WG": 1
+        },
+        "priority": {
+          "tp_activation.FWD": 0,
+          "moe_dispatch.FWD": 1,
+          "moe_combine.FWD": 0,
+          "dp_grad_bucket.WG": 2
+        },
+        "enforcer_us": 5
+      }
+    },
+    {
+      "name": "top2",
+      "analytical_us": 55326.58,
+      "ns3_ok": true,
+      "ns3_jct_us": 62804.25,
+      "ns3_exposed_comm_us": 56742.25,
+      "ns3_wall_s": 663.8,
+      "error": null,
+      "plan": {
+        "topology": "ring",
+        "ar_impl": [
+          "ring"
+        ],
+        "a2a_impl": [
+          "ring"
+        ],
+        "splits": 8,
+        "active_chunks": 8,
+        "inter_dim": "baseline",
+        "motifs": {
+          "tp_activation.FWD": 2,
+          "moe_dispatch.FWD": 4,
+          "moe_combine.FWD": 4,
+          "dp_grad_bucket.WG": 1
+        },
+        "priority": {
+          "tp_activation.FWD": 0,
+          "moe_dispatch.FWD": 1,
+          "moe_combine.FWD": 0,
+          "dp_grad_bucket.WG": 2
+        },
+        "enforcer_us": 5
+      }
+    },
+    {
+      "name": "top3",
+      "analytical_us": 55328.94,
+      "ns3_ok": true,
+      "ns3_jct_us": 62044.885,
+      "ns3_exposed_comm_us": 56017.885,
+      "ns3_wall_s": 664.8,
+      "error": null,
+      "plan": {
+        "topology": "ring",
+        "ar_impl": [
+          "ring"
+        ],
+        "a2a_impl": [
+          "ring"
+        ],
+        "splits": 8,
+        "active_chunks": 8,
+        "inter_dim": "baseline",
+        "motifs": {
+          "tp_activation.FWD": 1,
+          "moe_dispatch.FWD": 1,
+          "moe_combine.FWD": 1,
+          "dp_grad_bucket.WG": 1
+        },
+        "priority": {
+          "tp_activation.FWD": 0,
+          "moe_dispatch.FWD": 0,
+          "moe_combine.FWD": 0,
+          "dp_grad_bucket.WG": 2
+        },
+        "enforcer_us": 5
+      }
+    }
+  ],
+  "best": {
+    "name": "top3",
+    "analytical_us": 55328.94,
+    "ns3_ok": true,
+    "ns3_jct_us": 62044.885,
+    "ns3_exposed_comm_us": 56017.885,
+    "ns3_wall_s": 664.8,
+    "error": null,
+    "plan": {
+      "topology": "ring",
+      "ar_impl": [
+        "ring"
+      ],
+      "a2a_impl": [
+        "ring"
+      ],
+      "splits": 8,
+      "active_chunks": 8,
+      "inter_dim": "baseline",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 1,
+        "moe_combine.FWD": 1,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 0,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    }
+  }
+}

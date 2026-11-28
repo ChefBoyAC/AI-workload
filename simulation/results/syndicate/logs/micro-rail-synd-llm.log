@@ -1,0 +1,3 @@
+rail   syndicate-llm            AR 64MiB (TP activation)             546.005
+rail   syndicate-llm            AR 256MiB (DP gradient)              2160.846
+rail   syndicate-llm            A2A 128MiB (MoE dispatch/combine)    1836.106

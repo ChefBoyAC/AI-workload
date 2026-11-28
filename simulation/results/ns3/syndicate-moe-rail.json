@@ -1,0 +1,61 @@
+{
+  "name": "moe-v1_rail_syndicate_ns3",
+  "metrics": {
+    "Total Time (us)": 12397.037,
+    "Compute Time (us)": 6047.0,
+    "Exposed Communication Time (us)": 6350.037,
+    "Total Message Size (MiB, from workload contract)": 576.0,
+    "Comm fraction of JCT": 0.512222
+  },
+  "raw": {
+    "total_cycles": 12397037,
+    "exposed_comm_cycles": 6350037,
+    "compute_cycles_approx": 6047000,
+    "npu_finish_count": 16
+  },
+  "message_size_detail": {
+    "total_message_size_mib": 576.0,
+    "total_message_size_mb_approx": 576.0,
+    "per_step_message_size_mib": 576.0,
+    "training_steps": 1
+  },
+  "jct_proxy_us": 12397.037,
+  "notes": "Total Time (us) is the primary JCT proxy. Compute Time is approximated as total - exposed when Astra-SIM does not print a separate compute field. Append new fields to REQUIREMENTS.md \u00a77 if a live run surfaces more stable metrics.",
+  "extra": {
+    "workload": "moe-v1",
+    "topology": "rail",
+    "scheduler": "syndicate",
+    "backend": "ns3",
+    "npus": 16,
+    "passes": 1,
+    "plan": {
+      "topology": "rail",
+      "ar_impl": [
+        "direct",
+        "direct"
+      ],
+      "a2a_impl": [
+        "direct",
+        "direct"
+      ],
+      "splits": 16,
+      "active_chunks": 16,
+      "inter_dim": "roundRobin",
+      "motifs": {
+        "tp_activation.FWD": 1,
+        "moe_dispatch.FWD": 4,
+        "moe_combine.FWD": 2,
+        "dp_grad_bucket.WG": 1
+      },
+      "priority": {
+        "tp_activation.FWD": 0,
+        "moe_dispatch.FWD": 2,
+        "moe_combine.FWD": 0,
+        "dp_grad_bucket.WG": 2
+      },
+      "enforcer_us": 5
+    },
+    "selected_candidate": "top2",
+    "search": "results/syndicate/search-moe-v1-rail-p1.json"
+  }
+}
