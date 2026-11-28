@@ -10,7 +10,8 @@
   "remote_memory": "../../shared/remote_memory.json",
   "schedulers": {
     "baseline": "../../schedulers/baseline/rail.json",
-    "nccl": "../../schedulers/nccl/rail.json"
+    "nccl": "../../schedulers/nccl/rail.json",
+    "syndicate": "../../schedulers/syndicate/rail.json"
   },
   "how_to_run": "From simulation/ use docker compose (BACKEND=ns3 default). SCHEDULER=nccl|baseline only changes system.json; network stays backends/ns3/.",
   "backend": "ns3"

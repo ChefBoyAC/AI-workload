@@ -10,6 +10,7 @@
 #   docker compose run --rm moe-ring
 #   docker compose run --rm llm-torus
 #   SCHEDULER=baseline docker compose run --rm moe-rail
+#   SCHEDULER=syndicate docker compose run --rm moe-rail
 #   BACKEND=analytical docker compose run --rm moe-rail   # debug only
 #
 # Or one-shot with env overrides:
@@ -26,6 +27,8 @@ x-astra-sim-common: &astra-sim-common
   environment: &astra-env
     GENERATE: ${GENERATE:-1}
     SCHEDULER: ${SCHEDULER:-nccl}
+    SYNDICATE_MOTIFS: ${SYNDICATE_MOTIFS:-4}
+    SYNDICATE_MOTIF_DELAY_NS: ${SYNDICATE_MOTIF_DELAY_NS:-1000}
     BACKEND: ${BACKEND:-ns3}
     ASTRA_SIM_HOME: /opt/astra-sim
     PYTHONPATH: /workspace

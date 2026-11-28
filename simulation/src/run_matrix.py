@@ -4,7 +4,9 @@ Docker/matrix runner: LLM-v1 | MoE-v1  ×  Ring | Rail | Torus  ×  scheduler.
 Environment:
   WORKLOAD=llm-v1|moe-v1          (required for matrix mode; default llm-v1)
   TOPOLOGY=ring|rail|torus        (default rail)
-  SCHEDULER=nccl|baseline         (default nccl)
+  SCHEDULER=nccl|baseline|syndicate  (default nccl)
+  SYNDICATE_MOTIFS=<int>          motifs per collective when SCHEDULER=syndicate (default 4)
+  SYNDICATE_MOTIF_DELAY_NS=<int>  per-motif enforcer overhead in ns (default 1000)
   BACKEND=ns3|analytical          (default ns3 — fair matrix baseline)
   GENERATE=1|0                    regenerate text workload (default 1)
   ASTRA_SIM_HOME                  Astra-SIM checkout (default /opt/astra-sim)
@@ -33,7 +35,7 @@ from .workload.text_trace import write_llm_text_workload, write_moe_text_workloa
 
 VALID_WORKLOADS = {"llm-v1", "moe-v1"}
 VALID_TOPOLOGIES = {"ring", "rail", "torus"}
-VALID_SCHEDULERS = {"nccl", "baseline"}
+VALID_SCHEDULERS = {"nccl", "baseline", "syndicate"}
 VALID_BACKENDS = {"ns3", "analytical"}
 
 TOPOLOGY_NPUS = {
@@ -106,7 +108,19 @@ def copy_analytical_network(root: Path, topology: str, out_topology: Path) -> Pa
     return network_dst
 
 
-def write_workload_text(root: Path, workload: str, out_dir: Path) -> tuple[Path, dict]:
+def syndicate_knobs(scheduler: str) -> dict:
+    """Motif split knobs; only SYNDICATE changes the trace, others get k=1."""
+    if scheduler != "syndicate":
+        return {"motifs": 1, "motif_delay_ns": 0}
+    return {
+        "motifs": int(os.environ.get("SYNDICATE_MOTIFS", "4")),
+        "motif_delay_ns": int(os.environ.get("SYNDICATE_MOTIF_DELAY_NS", "1000")),
+    }
+
+
+def write_workload_text(
+    root: Path, workload: str, out_dir: Path, *, motifs: int = 1, motif_delay_ns: int = 0
+) -> tuple[Path, dict]:
     """
     Build Chakra text workload from the Rail YAML knobs (same payloads as matrix params).
     Unit count (GPUs/NPUs) is applied later at conversion time (16 for Ring/Rail/Torus).
@@ -115,14 +129,18 @@ def write_workload_text(root: Path, workload: str, out_dir: Path) -> tuple[Path,
     if workload == "llm-v1":
         config = load_config(root / "config" / "llm_v1_rail.yaml")
         params = llm_params_from_config(config)
-        text_path = write_llm_text_workload(params, out_dir)
+        text_path = write_llm_text_workload(
+            params, out_dir, motifs=motifs, motif_delay_ns=motif_delay_ns
+        )
         doc = build_llm_workload_document(params)
         write_json_replace(out_dir / "llm_v1_workload.json", doc)
         return text_path, doc
 
     config = load_config(root / "config" / "moe_rail.yaml")
     params = moe_params_from_config(config)
-    text_path = write_moe_text_workload(params, out_dir)
+    text_path = write_moe_text_workload(
+        params, out_dir, motifs=motifs, motif_delay_ns=motif_delay_ns
+    )
     doc = build_workload_document(params)
     write_json_replace(out_dir / "moe_workload.json", doc)
     return text_path, doc
@@ -216,7 +234,9 @@ def main() -> int:
     remote_memory = sys_dir / "remote_memory.json"
 
     if env_flag("GENERATE", "1"):
-        text_path, workload_doc = write_workload_text(root, workload, wl_dir)
+        text_path, workload_doc = write_workload_text(
+            root, workload, wl_dir, **syndicate_knobs(scheduler)
+        )
     else:
         candidate = (
             wl_dir / "llm_v1_workload.txt"
@@ -278,6 +298,7 @@ def main() -> int:
             "workload": workload,
             "topology": topology,
             "scheduler": scheduler,
+            "syndicate": syndicate_knobs(scheduler) if scheduler == "syndicate" else None,
             "backend": backend,
             "npus": npus,
             "experiment": str(experiment_dir(root, workload, topology)),

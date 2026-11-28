@@ -1,0 +1,28 @@
+{
+  "_comment": "SYNDICATE-inspired policy for rail (Astra-SIM approximation). Same collective/chunk knobs as NCCL so only motif split + order differ; motifs come from the trace (SYNDICATE_MOTIFS).",
+  "scheduling-policy": "FIFO",
+  "intra-dimension-scheduling": "FIFO",
+  "inter-dimension-scheduling": "baseline",
+  "endpoint-delay": 10,
+  "active-chunks-per-dimension": 8,
+  "preferred-dataset-splits": 8,
+  "all-reduce-implementation": [
+    "ring",
+    "ring"
+  ],
+  "all-gather-implementation": [
+    "ring",
+    "ring"
+  ],
+  "reduce-scatter-implementation": [
+    "ring",
+    "ring"
+  ],
+  "all-to-all-implementation": [
+    "direct",
+    "direct"
+  ],
+  "collective-optimization": "localBWAware",
+  "local-mem-bw": 1600,
+  "boost-mode": 0
+}
