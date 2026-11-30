@@ -1,0 +1,22 @@
+{
+  "topology": "rail",
+  "sketch": "/workspace/schedulers/taccl/sketches/rail.json",
+  "topo_profile": "/workspace/schedulers/taccl/topo/rail.json",
+  "npus": 16,
+  "synthesis": "sketch_guided_fallback",
+  "sizes_mib": [
+    64,
+    128,
+    256
+  ],
+  "collectives": {
+    "allreduce": {
+      "xml": "/workspace/schedulers/taccl/schedules/rail/allreduce.xml",
+      "sketch_chunkup": 2
+    },
+    "alltoall": {
+      "xml": "/workspace/schedulers/taccl/schedules/rail/alltoall.xml",
+      "sketch_chunkup": 2
+    }
+  }
+}

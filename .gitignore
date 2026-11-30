@@ -1,4 +1,7 @@
 *.et
+# TACCL custom collective ETs must be versioned for SCHEDULER=taccl runs.
+!simulation/schedulers/taccl/collectives/**/*.et
+**/convert.log
 __pycache__/
 .DS_Store
 log/

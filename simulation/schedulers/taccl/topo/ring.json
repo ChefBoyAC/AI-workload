@@ -1,0 +1,12 @@
+{
+  "name": "PR2_Ring_16",
+  "gpus_per_node": 16,
+  "nics_per_node": 1,
+  "alpha": 3.0,
+  "node_betas_list": [50],
+  "node_invbws_list": [53],
+  "remote_invbw": 53,
+  "remote_alpha": 3.0,
+  "remote_beta": 50,
+  "_profile_note": "Costs scaled for ILP integrality (TACCL INPUT_GUIDE). 50 GB/s / 500 ns ring from PR2 doc; beta placeholder ~ us/MiB * size."
+}

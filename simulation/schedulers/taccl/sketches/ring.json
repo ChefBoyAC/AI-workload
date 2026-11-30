@@ -1,0 +1,25 @@
+{
+  "_comment": "First-cut TACCL communication sketch for Progress Report 2 Ring (16-GPU ring). Aligns with microsoft/taccl sketch schema.",
+  "nnodes": 1,
+  "intranode_sketch": {
+    "strategy": "none",
+    "_note": "Non-hierarchical ring: no intra-node switch fabric; logical topology is the physical ring."
+  },
+  "internode_sketch": {
+    "strategy": "relay",
+    "internode_conn": {},
+    "_note": "Single logical node of 16 GPUs; transfers only along ring neighbors."
+  },
+  "logical_edges": [
+    [0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 6], [6, 7],
+    [7, 8], [8, 9], [9, 10], [10, 11], [11, 12], [12, 13], [13, 14], [14, 15], [15, 0]
+  ],
+  "symmetry_offsets": [[1, 16]],
+  "hyperparameters": {
+    "input_chunkup": 2,
+    "heuristic": 1,
+    "switch_policy": "na",
+    "target_collectives": ["AllReduce", "AllToAll"],
+    "input_sizes_mib": [64, 128, 256]
+  }
+}

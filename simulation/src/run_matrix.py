@@ -4,7 +4,7 @@ Docker/matrix runner: LLM-v1 | MoE-v1  ×  Ring | Rail | Torus  ×  scheduler.
 Environment:
   WORKLOAD=llm-v1|moe-v1          (required for matrix mode; default llm-v1)
   TOPOLOGY=ring|rail|torus        (default rail)
-  SCHEDULER=nccl|baseline         (default nccl)
+  SCHEDULER=nccl|baseline|taccl   (default nccl)
   BACKEND=ns3|analytical          (default ns3 — fair matrix baseline)
   GENERATE=1|0                    regenerate text workload (default 1)
   ASTRA_SIM_HOME                  Astra-SIM checkout (default /opt/astra-sim)
@@ -33,8 +33,16 @@ from .workload.text_trace import write_llm_text_workload, write_moe_text_workloa
 
 VALID_WORKLOADS = {"llm-v1", "moe-v1"}
 VALID_TOPOLOGIES = {"ring", "rail", "torus"}
-VALID_SCHEDULERS = {"nccl", "baseline"}
+VALID_SCHEDULERS = {"nccl", "baseline", "taccl"}
 VALID_BACKENDS = {"ns3", "analytical"}
+
+# Astra CollectiveAPI keys that point at Chakra ET prefixes (no ".N.et" suffix).
+_CUSTOM_COLLECTIVE_KEYS = (
+    "all-reduce-implementation-custom",
+    "all-gather-implementation-custom",
+    "reduce-scatter-implementation-custom",
+    "all-to-all-implementation-custom",
+)
 
 TOPOLOGY_NPUS = {
     "ring": 16,
@@ -91,9 +99,38 @@ def copy_system_inputs(
     # Strip helper comments Astra-SIM may not accept in JSON.
     system_doc = json.loads(system_src.read_text(encoding="utf-8"))
     system_doc.pop("_comment", None)
+    _absolutize_custom_collective_paths(root, system_doc)
     write_json_replace(system_dst, system_doc)
     shutil.copyfile(remote_src, remote_dst)
     return system_dst
+
+
+def _absolutize_custom_collective_paths(root: Path, system_doc: dict) -> None:
+    """
+    Resolve CollectiveAPI ET prefixes to absolute paths and require rank-0 ET exists.
+
+    Relative paths in schedulers/taccl/*.json are repo-root relative (simulation/).
+    """
+    for key in _CUSTOM_COLLECTIVE_KEYS:
+        if key not in system_doc:
+            continue
+        values = system_doc[key]
+        if not isinstance(values, list):
+            raise ValueError(f"{key} must be a list of ET prefixes")
+        resolved: list[str] = []
+        for raw in values:
+            path = Path(str(raw))
+            if not path.is_absolute():
+                path = (root / path).resolve()
+            et0 = Path(f"{path}.0.et")
+            if not et0.exists():
+                raise FileNotFoundError(
+                    f"Custom collective ET missing for {key}: {et0}. "
+                    "On branch taccl run: bash schedulers/taccl/scripts/convert_ets.sh "
+                    "(inside Docker with CollectiveAPI mounted)."
+                )
+            resolved.append(str(path))
+        system_doc[key] = resolved
 
 
 def copy_analytical_network(root: Path, topology: str, out_topology: Path) -> Path:

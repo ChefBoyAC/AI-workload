@@ -1,0 +1,20 @@
+{
+  "_comment": "TACCL column for Rail: sketch uses switch intra + rail relays; custom AR/A2A ETs.",
+  "scheduling-policy": "FIFO",
+  "intra-dimension-scheduling": "FIFO",
+  "inter-dimension-scheduling": "baseline",
+  "endpoint-delay": 10,
+  "active-chunks-per-dimension": 1,
+  "preferred-dataset-splits": 1,
+  "all-reduce-implementation-custom": [
+    "schedulers/taccl/collectives/rail/allreduce_256mib/collective"
+  ],
+  "all-to-all-implementation-custom": [
+    "schedulers/taccl/collectives/rail/alltoall_128mib/collective"
+  ],
+  "all-gather-implementation": ["ring", "ring"],
+  "reduce-scatter-implementation": ["ring", "ring"],
+  "collective-optimization": "localBWAware",
+  "local-mem-bw": 1600,
+  "boost-mode": 0
+}

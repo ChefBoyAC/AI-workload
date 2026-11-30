@@ -1,0 +1,12 @@
+{
+  "name": "PR2_Rail_2x8",
+  "gpus_per_node": 8,
+  "nics_per_node": 8,
+  "alpha": 1.0,
+  "node_betas_list": [8],
+  "node_invbws_list": [9],
+  "remote_invbw": 53,
+  "remote_alpha": 3.0,
+  "remote_beta": 50,
+  "_profile_note": "Intra ~300 GB/s (low beta), inter/rail ~50 GB/s (higher beta). Matches PR2 Rail dual-rate fabric."
+}

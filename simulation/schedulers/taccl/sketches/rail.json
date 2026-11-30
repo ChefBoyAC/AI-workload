@@ -1,0 +1,33 @@
+{
+  "_comment": "First-cut TACCL sketch for Rail: 2 servers x 8 GPUs. Switch intra-node + rail relays inter-node (matches PR2 / TACCL.pdf human-in-the-loop sketch idea).",
+  "nnodes": 2,
+  "intranode_sketch": {
+    "strategy": "switch",
+    "switches": [[0, 1, 2, 3, 4, 5, 6, 7], [8, 9, 10, 11, 12, 13, 14, 15]],
+    "switch_hyperedge_strategy": ["uc-min", "uc-min"],
+    "_note": "uc-min: minimize switch hyperedges into ring-like structure for larger payloads (TACCL.pdf)."
+  },
+  "internode_sketch": {
+    "strategy": "relay",
+    "internode_conn": {
+      "0": [8], "1": [9], "2": [10], "3": [11],
+      "4": [12], "5": [13], "6": [14], "7": [15]
+    },
+    "gpus_to_sender_rev_map": {
+      "0": [0], "1": [1], "2": [2], "3": [3],
+      "4": [4], "5": [5], "6": [6], "7": [7],
+      "8": [8], "9": [9], "10": [10], "11": [11],
+      "12": [12], "13": [13], "14": [14], "15": [15]
+    },
+    "enforce_ordering": true
+  },
+  "logical_edges_note": "Intra-node pairs via switch; inter-node only rail pairs i <-> i+8.",
+  "symmetry_offsets": [[8, 16]],
+  "hyperparameters": {
+    "input_chunkup": 2,
+    "heuristic": 1,
+    "switch_policy": "uc-min",
+    "target_collectives": ["AllReduce", "AllToAll"],
+    "input_sizes_mib": [64, 128, 256]
+  }
+}

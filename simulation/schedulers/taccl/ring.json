@@ -1,0 +1,20 @@
+{
+  "_comment": "TACCL column for 1D Ring: custom AllReduce + AllToAll from sketch-guided ETs; native ring for AG/RS.",
+  "scheduling-policy": "FIFO",
+  "endpoint-delay": 10,
+  "active-chunks-per-dimension": 1,
+  "preferred-dataset-splits": 1,
+  "all-reduce-implementation-custom": [
+    "schedulers/taccl/collectives/ring/allreduce_256mib/collective"
+  ],
+  "all-to-all-implementation-custom": [
+    "schedulers/taccl/collectives/ring/alltoall_128mib/collective"
+  ],
+  "all-gather-implementation": ["ring"],
+  "reduce-scatter-implementation": ["ring"],
+  "collective-optimization": "localBWAware",
+  "local-mem-bw": 1600,
+  "boost-mode": 0,
+  "roofline-enabled": 0,
+  "peak-perf": 900
+}

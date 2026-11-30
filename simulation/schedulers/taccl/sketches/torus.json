@@ -1,0 +1,23 @@
+{
+  "_comment": "First-cut TACCL sketch for 3D Torus 4x2x2. TACCL.pdf notes non-hierarchical topologies allow less sketch exploration than DGX/NDv2.",
+  "nnodes": 1,
+  "intranode_sketch": {
+    "strategy": "none",
+    "_note": "Treat 4x2x2 as one logical fabric; routes constrained to torus neighbor edges only."
+  },
+  "internode_sketch": {
+    "strategy": "relay",
+    "internode_conn": {}
+  },
+  "dims": [4, 2, 2],
+  "logical_edges": "generated_from_dims",
+  "symmetry_offsets": [[1, 16], [4, 16], [8, 16]],
+  "hyperparameters": {
+    "input_chunkup": 2,
+    "heuristic": 1,
+    "switch_policy": "na",
+    "target_collectives": ["AllReduce", "AllToAll"],
+    "input_sizes_mib": [64, 128, 256],
+    "routing": "dimension_order_rings"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "topology": "ring",
+  "sketch": "/workspace/schedulers/taccl/sketches/ring.json",
+  "topo_profile": "/workspace/schedulers/taccl/topo/ring.json",
+  "npus": 16,
+  "synthesis": "sketch_guided_fallback",
+  "sizes_mib": [
+    64,
+    128,
+    256
+  ],
+  "collectives": {
+    "allreduce": {
+      "xml": "/workspace/schedulers/taccl/schedules/ring/allreduce.xml",
+      "sketch_chunkup": 2
+    },
+    "alltoall": {
+      "xml": "/workspace/schedulers/taccl/schedules/ring/alltoall.xml",
+      "sketch_chunkup": 2
+    }
+  }
+}

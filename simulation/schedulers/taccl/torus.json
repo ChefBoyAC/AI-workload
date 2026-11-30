@@ -1,0 +1,18 @@
+{
+  "_comment": "TACCL column for 3D Torus: neighbor-only sketch-guided custom AR/A2A.",
+  "scheduling-policy": "FIFO",
+  "endpoint-delay": 10,
+  "active-chunks-per-dimension": 1,
+  "preferred-dataset-splits": 1,
+  "all-reduce-implementation-custom": [
+    "schedulers/taccl/collectives/torus/allreduce_256mib/collective"
+  ],
+  "all-to-all-implementation-custom": [
+    "schedulers/taccl/collectives/torus/alltoall_128mib/collective"
+  ],
+  "all-gather-implementation": ["ring", "ring", "ring"],
+  "reduce-scatter-implementation": ["ring", "ring", "ring"],
+  "collective-optimization": "localBWAware",
+  "local-mem-bw": 1600,
+  "boost-mode": 0
+}

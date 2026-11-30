@@ -1,0 +1,22 @@
+{
+  "topology": "torus",
+  "sketch": "/workspace/schedulers/taccl/sketches/torus.json",
+  "topo_profile": "/workspace/schedulers/taccl/topo/torus.json",
+  "npus": 16,
+  "synthesis": "sketch_guided_fallback",
+  "sizes_mib": [
+    64,
+    128,
+    256
+  ],
+  "collectives": {
+    "allreduce": {
+      "xml": "/workspace/schedulers/taccl/schedules/torus/allreduce.xml",
+      "sketch_chunkup": 2
+    },
+    "alltoall": {
+      "xml": "/workspace/schedulers/taccl/schedules/torus/alltoall.xml",
+      "sketch_chunkup": 2
+    }
+  }
+}

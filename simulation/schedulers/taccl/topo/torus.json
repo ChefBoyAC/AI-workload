@@ -1,0 +1,12 @@
+{
+  "name": "PR2_Torus_4x2x2",
+  "gpus_per_node": 16,
+  "nics_per_node": 1,
+  "alpha": 3.0,
+  "node_betas_list": [50],
+  "node_invbws_list": [53],
+  "remote_invbw": 53,
+  "remote_alpha": 3.0,
+  "remote_beta": 50,
+  "_profile_note": "Uniform 50 GB/s / 500 ns torus links from PR2 doc."
+}
