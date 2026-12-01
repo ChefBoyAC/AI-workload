@@ -1,5 +1,5 @@
-<!-- intended_coll_size_mib=256 topology=rail sketch-guided schedule for Astra CollectiveAPI -->
-<algo name="taccl_rail_alltoall" proto="Simple" nchannels="1" nchunksperloop="16" ngpus="16" coll="alltoall" inplace="0">
+<!-- intended_coll_size_mib=256 topology=rail nchannels=1 chunkup=1 sketch-guided -->
+<algo name="taccl_rail_alltoall_256mib" proto="Simple" nchannels="1" nchunksperloop="16" ngpus="16" coll="alltoall" inplace="0">
   <gpu id="0" i_chunks="16" o_chunks="16" s_chunks="0">
     <tb id="0" send="1" recv="8" chan="0">
       <step s="0" type="s" srcbuf="i" srcoff="0" dstbuf="i" dstoff="0" cnt="1" depid="-1" deps="-1" hasdep="0"/>

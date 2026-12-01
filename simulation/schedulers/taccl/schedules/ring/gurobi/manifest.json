@@ -1,0 +1,20 @@
+{
+  "topology": "ring",
+  "synthesis": "taccl_solve_gurobi_milp",
+  "covers_workloads": [
+    "llm-v1",
+    "moe-v1"
+  ],
+  "collectives": [
+    "Allgather",
+    "Allreduce",
+    "Alltoall"
+  ],
+  "files": [
+    "Allgather.n16.chunks2-HubAndSpoke-PR2_Ring_16-.n16-steps15.chunks2-tacclsol-improve-1796087620_taccl.sccl.json",
+    "Allreduce.n16.chunks2-HubAndSpoke-PR2_Ring_16-.n16-steps30.chunks32-gurobisol-1796087620-allreduce-1796087670_i1_scRemote1_IBContig.sccl.xml",
+    "Allreduce.n16.chunks2-HubAndSpoke-PR2_Ring_16-.n16-steps30.chunks32-gurobisol-1796087620-allreduce-1796087670_taccl.sccl.json",
+    "Alltoall.n16.chunks2-HubAndSpoke-PR2_Ring_16-.n16-steps1.chunks2-tacclsol-improve-1796087938_i1_scRemote1_IBContig.sccl.xml",
+    "Alltoall.n16.chunks2-HubAndSpoke-PR2_Ring_16-.n16-steps1.chunks2-tacclsol-improve-1796087938_taccl.sccl.json"
+  ]
+}

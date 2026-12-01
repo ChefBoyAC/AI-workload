@@ -1,0 +1,20 @@
+{
+  "topology": "torus",
+  "synthesis": "taccl_solve_gurobi_milp",
+  "covers_workloads": [
+    "llm-v1",
+    "moe-v1"
+  ],
+  "collectives": [
+    "Allgather",
+    "Allreduce",
+    "Alltoall"
+  ],
+  "files": [
+    "Allgather.n16.chunks2-HubAndSpoke-PR2_Torus_4x2x2-.n16-steps15.chunks2-tacclsol-improve-1796088047_taccl.sccl.json",
+    "Allreduce.n16.chunks2-HubAndSpoke-PR2_Torus_4x2x2-.n16-steps30.chunks32-gurobisol-1796088047-allreduce-1796088048_i1_scRemote1_IBContig.sccl.xml",
+    "Allreduce.n16.chunks2-HubAndSpoke-PR2_Torus_4x2x2-.n16-steps30.chunks32-gurobisol-1796088047-allreduce-1796088048_taccl.sccl.json",
+    "Alltoall.n16.chunks2-HubAndSpoke-PR2_Torus_4x2x2-.n16-steps1.chunks2-tacclsol-improve-1796088062_i1_scRemote1_IBContig.sccl.xml",
+    "Alltoall.n16.chunks2-HubAndSpoke-PR2_Torus_4x2x2-.n16-steps1.chunks2-tacclsol-improve-1796088062_taccl.sccl.json"
+  ]
+}

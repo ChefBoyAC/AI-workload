@@ -1,0 +1,21 @@
+{
+  "topology": "rail",
+  "synthesis": "taccl_solve_gurobi_milp",
+  "covers_workloads": [
+    "llm-v1",
+    "moe-v1"
+  ],
+  "collectives": [
+    "Allgather",
+    "Allreduce",
+    "Alltoall"
+  ],
+  "files": [
+    "Allgather.n16.chunks2-HubAndSpoke-PR2_Rail_2x8-.n8-steps12.chunks2-tacclsol-improve-1796078442_taccl.sccl.json",
+    "Allreduce.n16.chunks2-HubAndSpoke-PR2_Rail_2x8-.n8-steps25.chunks32-gurobisol-1796078442-allreduce-1796078451_taccl.sccl.json",
+    "Allreduce.n16.chunks2-HubAndSpoke-PR2_Rail_2x8-.n8-steps25.chunks32-gurobisol-1796078442-allreduce-1796085376_i1_scRemote1_IBContig.sccl.xml",
+    "Allreduce.n16.chunks2-HubAndSpoke-PR2_Rail_2x8-.n8-steps25.chunks32-gurobisol-1796078442-allreduce-1796085376_taccl.sccl.json",
+    "Alltoall.n16.chunks2-HubAndSpoke-PR2_Rail_2x8-.n8-steps4.chunks2-tacclsol-improve-1796080339_i1_scRemote1_IBContig.sccl.xml",
+    "Alltoall.n16.chunks2-HubAndSpoke-PR2_Rail_2x8-.n8-steps4.chunks2-tacclsol-improve-1796080339_taccl.sccl.json"
+  ]
+}

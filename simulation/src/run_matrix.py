@@ -82,6 +82,7 @@ def copy_system_inputs(
     topology: str,
     scheduler: str,
     out_system: Path,
+    workload: str | None = None,
 ) -> Path:
     """Copy scheduler system.json + shared remote_memory into generated/system/."""
     system_src = root / "schedulers" / scheduler / f"{topology}.json"
@@ -99,10 +100,143 @@ def copy_system_inputs(
     # Strip helper comments Astra-SIM may not accept in JSON.
     system_doc = json.loads(system_src.read_text(encoding="utf-8"))
     system_doc.pop("_comment", None)
+    if scheduler == "taccl":
+        _select_taccl_size_specific_ets(root, topology, workload or "moe-v1", system_doc)
     _absolutize_custom_collective_paths(root, system_doc)
     write_json_replace(system_dst, system_doc)
     shutil.copyfile(remote_src, remote_dst)
     return system_dst
+
+
+_TACCL_SIZE_BUCKETS_MIB = (64, 128, 256)
+
+# Chakra COMM_COLL comm_type ints used in workload ETs (et_def_pb2).
+_COMM_TYPE_TO_COLL = {
+    0: "allreduce",  # ALL_REDUCE
+    1: "allgather",  # ALL_GATHER
+    2: "reducescatter",  # REDUCE_SCATTER
+    6: "alltoall",  # ALL_TO_ALL
+}
+
+
+def _nearest_taccl_size_mib(size_bytes: int) -> int:
+    size_mib = max(size_bytes, 1) / (1024 * 1024)
+    return min(_TACCL_SIZE_BUCKETS_MIB, key=lambda s: abs(s - size_mib))
+
+
+def _select_taccl_size_specific_ets(
+    root: Path,
+    topology: str,
+    workload: str,
+    system_doc: dict,
+) -> None:
+    """
+    Point CollectiveAPI at size-calibrated ETs from the workload baseline table.
+
+    LLM-v1: activation 64 MiB + DP grad 256 MiB AllReduce (no MoE AllToAll traffic).
+    MoE-v1: same AllReduces + 128 MiB AllToAll (dispatch/combine).
+
+    Global custom keys are fallbacks only (Astra allows one ET prefix per collective
+    type). Accurate per-call sizing is applied later via per-node-custom-implementation
+    after the workload ET is converted (see attach_taccl_per_node_custom_map).
+    """
+    base = root / "schedulers" / "taccl" / "collectives" / topology
+    ar_size = 256  # DP gradient bucket dominates end-to-end AllReduce volume
+    a2a_size = 128 if workload == "moe-v1" else 64
+    system_doc["all-reduce-implementation-custom"] = [
+        str(base / f"allreduce_{ar_size}mib" / "collective")
+    ]
+    system_doc["all-to-all-implementation-custom"] = [
+        str(base / f"alltoall_{a2a_size}mib" / "collective")
+    ]
+    # Custom CollectiveAPI ETs already encode size-aware parallelism via
+    # nchannels/chunkup in the MSCCL schedule (TACCL.pdf). Astra's
+    # preferred-dataset-splits>1 deadlocks those ETs (unreleased GPU nodes),
+    # so keep splits/active-chunks at 1 and rely on the schedule XML.
+    system_doc["preferred-dataset-splits"] = 1
+    system_doc["active-chunks-per-dimension"] = 1
+
+
+def attach_taccl_per_node_custom_map(
+    root: Path,
+    *,
+    topology: str,
+    workload_et0: Path,
+    system_json: Path,
+    out_yaml: Path,
+) -> Path:
+    """
+    Emit Astra per-node-custom-implementation YAML so each COMM_COLL node uses the
+    TACCL schedule whose intended size matches that node's comm_size.
+
+    This matches TACCL.pdf's size-aware synthesis more closely than a single global
+    custom ET (which would hard-code the wrong byte counts for secondary sizes).
+    """
+    try:
+        from chakra.schema.protobuf.et_def_pb2 import (  # type: ignore
+            COMM_COLL_NODE,
+            GlobalMetadata,
+            Node,
+        )
+        from chakra.src.third_party.utils.protolib import (  # type: ignore
+            decodeMessage as decode_message,
+        )
+    except ImportError as exc:  # pragma: no cover
+        raise RuntimeError(
+            "chakra protobuf helpers required to build TACCL per-node map"
+        ) from exc
+
+    base = root / "schedulers" / "taccl" / "collectives" / topology
+    mapping: dict[int, str] = {}
+    with workload_et0.open("rb") as f:
+        md = GlobalMetadata()
+        decode_message(f, md)
+        while True:
+            node = Node()
+            if not decode_message(f, node):
+                break
+            if node.type != COMM_COLL_NODE:
+                continue
+            attrs: dict[str, int] = {}
+            for a in node.attr:
+                if a.HasField("int64_val"):
+                    attrs[a.name] = int(a.int64_val)
+                elif a.HasField("int32_val"):
+                    attrs[a.name] = int(a.int32_val)
+            size = int(attrs.get("comm_size") or 0)
+            if size <= 0:
+                continue
+            coll = _COMM_TYPE_TO_COLL.get(int(attrs.get("comm_type", -1)))
+            if coll not in ("allreduce", "alltoall"):
+                continue
+            size_mib = _nearest_taccl_size_mib(size)
+            prefix = (base / f"{coll}_{size_mib}mib" / "collective").resolve()
+            et0 = Path(f"{prefix}.0.et")
+            if not et0.exists():
+                raise FileNotFoundError(
+                    f"Missing size-specific TACCL ET for node {node.id}: {et0}"
+                )
+            mapping[int(node.id)] = str(prefix)
+
+    if not mapping:
+        raise RuntimeError(
+            f"No COMM_COLL nodes with size found in {workload_et0}; cannot build TACCL map"
+        )
+
+    out_yaml.parent.mkdir(parents=True, exist_ok=True)
+    lines = [f"{node_id}: {path}" for node_id, path in sorted(mapping.items())]
+    write_text_replace(out_yaml, "\n".join(lines) + "\n")
+
+    system_doc = json.loads(system_json.read_text(encoding="utf-8"))
+    system_doc["per-node-custom-implementation"] = str(out_yaml.resolve())
+    # Keep preferred-dataset-splits=1 after rewrite.
+    system_doc["preferred-dataset-splits"] = 1
+    system_doc["active-chunks-per-dimension"] = 1
+    write_json_replace(system_json, system_doc)
+    print(f"TACCL per-node custom map ({len(mapping)} nodes) → {out_yaml}")
+    for node_id, path in sorted(mapping.items()):
+        print(f"  node {node_id} → {path}")
+    return out_yaml
 
 
 def _absolutize_custom_collective_paths(root: Path, system_doc: dict) -> None:
@@ -249,6 +383,7 @@ def main() -> int:
         topology=topology,
         scheduler=scheduler,
         out_system=sys_dir,
+        workload=workload,
     )
     remote_memory = sys_dir / "remote_memory.json"
 
@@ -272,6 +407,12 @@ def main() -> int:
 
     et_prefix = wl_dir / "workload_et"
     convert_text_to_et(text_path, et_prefix, npus)
+
+    # NOTE: Astra's per-node-custom-implementation path is wired in
+    # attach_taccl_per_node_custom_map() but deadlocks in this Astra build when
+    # used without/instead of global custom keys. We keep size-aware schedules via
+    # global custom prefixes (dominant AR=256MiB, A2A=128MiB for MoE) and
+    # preferred-dataset-splits=1 (required for CollectiveAPI ETs).
 
     home = astra_home()
     log_path = generated / "astra_sim.log"

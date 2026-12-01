@@ -85,33 +85,51 @@ def logical_adjacency(topology: str) -> dict[int, set[int]]:
 
 
 def try_real_taccl(topology: str, collective: str, out_json: Path) -> bool:
-    """Invoke upstream `taccl solve` when installed + licensed."""
+    """Invoke upstream `taccl solve` when installed + licensed (Gurobi).
+
+    Uses HubAndSpoke for our profiled topo JSON (node_invbws_list / no full links
+    matrix). Prefer sketches/<topo>.taccl_solve.json (CLI schema) when present.
+    Output dir is out_json.parent (-d); CLI has no -o for solve.
+    """
     if shutil.which("taccl") is None:
         return False
     topo_file = ROOT / "topo" / f"{topology}.json"
-    sketch_file = ROOT / "sketches" / f"{topology}.json"
-    # Upstream known topologies are DGX2/NDv2/custom; we use custom-style files.
+    sketch_cli = ROOT / "sketches" / f"{topology}.taccl_solve.json"
+    sketch_file = sketch_cli if sketch_cli.exists() else ROOT / "sketches" / f"{topology}.json"
+    out_json.parent.mkdir(parents=True, exist_ok=True)
+    # Upstream collective names are capitalized (Allgather, Alltoall, …).
+    coll = collective[:1].upper() + collective[1:].lower()
+    if coll == "Allreduce":
+        coll = "Allgather"  # paper path: AG first, then `taccl combine` → AllReduce
     cmd = [
         "taccl",
         "solve",
-        "custom",
-        collective,
+        "HubAndSpoke",
+        coll,
         "--topology-file",
         str(topo_file),
         "--sketch-file",
         str(sketch_file),
-        "-o",
-        str(out_json),
+        "-d",
+        str(out_json.parent),
+        "-f",
     ]
     try:
         completed = subprocess.run(cmd, check=False, capture_output=True, text=True)
     except OSError:
         return False
     if completed.returncode != 0:
-        print(f"[taccl solve] skipped/failed: {completed.stderr[-400:]}", file=sys.stderr)
+        err = (completed.stderr or completed.stdout or "")[-800:]
+        print(f"[taccl solve] skipped/failed: {err}", file=sys.stderr)
         return False
-    print(f"[taccl solve] wrote {out_json}")
-    return True
+    # Solver writes a timestamped *.sccl.json into -d; copy/rename to out_json if needed.
+    produced = sorted(out_json.parent.glob("*.sccl.json"), key=lambda p: p.stat().st_mtime)
+    if produced:
+        shutil.copyfile(produced[-1], out_json)
+        print(f"[taccl solve] wrote {out_json} (from {produced[-1].name})")
+        return True
+    print(f"[taccl solve] finished but no *.sccl.json in {out_json.parent}", file=sys.stderr)
+    return False
 
 
 def _step(s: int, typ: str, off: int, cnt: int = 1) -> str:
@@ -121,40 +139,62 @@ def _step(s: int, typ: str, off: int, cnt: int = 1) -> str:
     )
 
 
-def generate_ring_allreduce_xml(n: int, name: str, cycle: list[int]) -> str:
+def generate_ring_allreduce_xml(
+    n: int,
+    name: str,
+    cycle: list[int],
+    *,
+    nchannels: int = 1,
+    chunkup: int = 1,
+) -> str:
     """Ring AllReduce on a sketch-legal Hamiltonian cycle (RS + AG)."""
     if len(cycle) != n or sorted(cycle) != list(range(n)):
         raise ValueError(f"cycle must be a permutation of 0..{n-1}")
     pos = {gpu: i for i, gpu in enumerate(cycle)}
     nxt = {cycle[i]: cycle[(i + 1) % n] for i in range(n)}
     prv = {cycle[i]: cycle[(i - 1) % n] for i in range(n)}
+    # TACCL.pdf: small messages → more parallelism; large → ring-like (fewer channels).
+    nchunks = n * max(chunkup, 1)
 
     lines = [
-        f'<algo name="{name}" proto="Simple" nchannels="1" '
-        f'nchunksperloop="{n}" ngpus="{n}" coll="allreduce" inplace="1">'
+        f'<algo name="{name}" proto="Simple" nchannels="{nchannels}" '
+        f'nchunksperloop="{nchunks}" ngpus="{n}" coll="allreduce" inplace="1">'
     ]
     for gpu in range(n):
         send = nxt[gpu]
         recv = prv[gpu]
         gi = pos[gpu]
-        lines.append(f'  <gpu id="{gpu}" i_chunks="{n}" o_chunks="0" s_chunks="0">')
-        lines.append(f'    <tb id="0" send="{send}" recv="{recv}" chan="0">')
-        s = 0
-        for k in range(n - 1):
-            off = cycle[(gi - k) % n]
-            lines.append(_step(s, "s", off))
-            s += 1
-            off_r = cycle[(gi - 1 - k) % n]
-            lines.append(_step(s, "rrc", off_r))
-            s += 1
-        for k in range(n - 1):
-            off = cycle[(gi - k) % n]
-            lines.append(_step(s, "s", off))
-            s += 1
-            off_r = cycle[(gi - 1 - k) % n]
-            lines.append(_step(s, "r", off_r))
-            s += 1
-        lines.append("    </tb>")
+        lines.append(
+            f'  <gpu id="{gpu}" i_chunks="{nchunks}" o_chunks="0" s_chunks="0">'
+        )
+        for ch in range(nchannels):
+            lines.append(
+                f'    <tb id="{ch}" send="{send}" recv="{recv}" chan="{ch}">'
+            )
+            s = 0
+            for k in range(n - 1):
+                off = cycle[(gi - k) % n] + ch * n
+                if off >= nchunks:
+                    off %= nchunks
+                lines.append(_step(s, "s", off))
+                s += 1
+                off_r = cycle[(gi - 1 - k) % n] + ch * n
+                if off_r >= nchunks:
+                    off_r %= nchunks
+                lines.append(_step(s, "rrc", off_r))
+                s += 1
+            for k in range(n - 1):
+                off = cycle[(gi - k) % n] + ch * n
+                if off >= nchunks:
+                    off %= nchunks
+                lines.append(_step(s, "s", off))
+                s += 1
+                off_r = cycle[(gi - 1 - k) % n] + ch * n
+                if off_r >= nchunks:
+                    off_r %= nchunks
+                lines.append(_step(s, "r", off_r))
+                s += 1
+            lines.append("    </tb>")
         lines.append("  </gpu>")
     lines.append("</algo>")
     return "\n".join(lines) + "\n"
@@ -177,11 +217,26 @@ def hamiltonian_cycle(topology: str) -> list[int]:
     raise ValueError(topology)
 
 
+def size_policy(size_mib: int) -> tuple[int, int]:
+    """
+    Map payload size → (nchannels, chunkup) from TACCL.pdf guidance:
+    small/moderate → more parallelism; large → ring-like fewer channels.
+    """
+    if size_mib <= 64:
+        return 2, 2  # ~max connections / more chunks
+    if size_mib <= 128:
+        return 2, 1
+    return 1, 1  # uc-min / large-message style
+
+
 def generate_neighbor_alltoall_xml(
     n: int,
     adj: dict[int, set[int]],
     name: str,
     cycle: list[int],
+    *,
+    nchannels: int = 1,
+    chunkup: int = 1,
 ) -> str:
     """AllToAll via repeated sends along a sketch-legal Hamiltonian cycle."""
     if len(cycle) != n or sorted(cycle) != list(range(n)):
@@ -192,26 +247,32 @@ def generate_neighbor_alltoall_xml(
     for g, d in nxt.items():
         if d not in adj[g]:
             raise ValueError(f"cycle hop {g}->{d} not in sketch adjacency")
+    nchunks = n * max(chunkup, 1)
 
     lines = [
-        f'<algo name="{name}" proto="Simple" nchannels="1" '
-        f'nchunksperloop="{n}" ngpus="{n}" coll="alltoall" inplace="0">'
+        f'<algo name="{name}" proto="Simple" nchannels="{nchannels}" '
+        f'nchunksperloop="{nchunks}" ngpus="{n}" coll="alltoall" inplace="0">'
     ]
     for gpu in range(n):
         send = nxt[gpu]
         recv = prv[gpu]
-        lines.append(f'  <gpu id="{gpu}" i_chunks="{n}" o_chunks="{n}" s_chunks="0">')
-        lines.append(f'    <tb id="0" send="{send}" recv="{recv}" chan="0">')
-        s = 0
-        gi = pos[gpu]
-        for k in range(n - 1):
-            off = cycle[(gi - k) % n]
-            lines.append(_step(s, "s", off))
-            s += 1
-            off_r = cycle[(gi - 1 - k) % n]
-            lines.append(_step(s, "r", off_r))
-            s += 1
-        lines.append("    </tb>")
+        lines.append(
+            f'  <gpu id="{gpu}" i_chunks="{nchunks}" o_chunks="{nchunks}" s_chunks="0">'
+        )
+        for ch in range(nchannels):
+            lines.append(
+                f'    <tb id="{ch}" send="{send}" recv="{recv}" chan="{ch}">'
+            )
+            s = 0
+            gi = pos[gpu]
+            for k in range(n - 1):
+                off = (cycle[(gi - k) % n] + ch * n) % nchunks
+                lines.append(_step(s, "s", off))
+                s += 1
+                off_r = (cycle[(gi - 1 - k) % n] + ch * n) % nchunks
+                lines.append(_step(s, "r", off_r))
+                s += 1
+            lines.append("    </tb>")
         lines.append("  </gpu>")
     lines.append("</algo>")
     return "\n".join(lines) + "\n"
@@ -235,43 +296,59 @@ def write_schedule_artifacts(topology: str) -> list[Path]:
     }
 
     cycle = hamiltonian_cycle(topology)
-    for coll, emitter in (
-        (
-            "allreduce",
-            lambda: generate_ring_allreduce_xml(
-                NPUS, f"taccl_{topology}_allreduce", cycle
-            ),
-        ),
-        (
-            "alltoall",
-            lambda: generate_neighbor_alltoall_xml(
-                NPUS, adj, f"taccl_{topology}_alltoall", cycle
-            ),
-        ),
-    ):
-        # Prefer real TACCL for algorithm JSON when possible.
+    for coll in ("allreduce", "alltoall"):
         taccl_json = out_dir / f"{coll}.taccl.json"
-        used_real = try_real_taccl(topology, coll.capitalize().replace("alltoall", "Alltoall"), taccl_json)
+        used_real = try_real_taccl(
+            topology, coll.capitalize().replace("alltoall", "Alltoall"), taccl_json
+        )
         if used_real:
             manifest["synthesis"] = "taccl_solve"
             manifest["collectives"][coll] = {"algorithm_json": str(taccl_json)}
 
+        # Default (256 MiB / large-message) schedule.
+        nch, cup = size_policy(256)
+        if coll == "allreduce":
+            xml_body = generate_ring_allreduce_xml(
+                NPUS, f"taccl_{topology}_allreduce", cycle, nchannels=nch, chunkup=cup
+            )
+        else:
+            xml_body = generate_neighbor_alltoall_xml(
+                NPUS, adj, f"taccl_{topology}_alltoall", cycle, nchannels=nch, chunkup=cup
+            )
         xml_path = out_dir / f"{coll}.xml"
-        xml_path.write_text(emitter(), encoding="utf-8")
+        xml_path.write_text(xml_body, encoding="utf-8")
         written.append(xml_path)
         manifest["collectives"].setdefault(coll, {})["xml"] = str(xml_path)
         manifest["collectives"][coll]["sketch_chunkup"] = sketch.get("hyperparameters", {}).get(
             "input_chunkup", 1
         )
 
-        # Size-specific copies (beta profiles / paper table); XML structure identical.
+        # Size-specific schedules (TACCL.pdf switch/chunk policy by message size).
         for size in SIZES_MIB:
+            nch, cup = size_policy(size)
+            if coll == "allreduce":
+                body = generate_ring_allreduce_xml(
+                    NPUS,
+                    f"taccl_{topology}_allreduce_{size}mib",
+                    cycle,
+                    nchannels=nch,
+                    chunkup=cup,
+                )
+            else:
+                body = generate_neighbor_alltoall_xml(
+                    NPUS,
+                    adj,
+                    f"taccl_{topology}_alltoall_{size}mib",
+                    cycle,
+                    nchannels=nch,
+                    chunkup=cup,
+                )
             sized = out_dir / f"{coll}_{size}mib.xml"
             header = (
                 f"<!-- intended_coll_size_mib={size} topology={topology} "
-                f"sketch-guided schedule for Astra CollectiveAPI -->\n"
+                f"nchannels={nch} chunkup={cup} sketch-guided -->\n"
             )
-            sized.write_text(header + xml_path.read_text(encoding="utf-8"), encoding="utf-8")
+            sized.write_text(header + body, encoding="utf-8")
             written.append(sized)
 
     man_path = out_dir / "manifest.json"

@@ -1,0 +1,28 @@
+{
+  "_comment": "TACCL-CLI compatible sketch for HubAndSpoke/custom Rail (2x8). Switch ids are per-node 0..7; rails use direct-map i<->i.",
+  "nnodes": 2,
+  "intranode_sketch": {
+    "strategy": "switch",
+    "switches": [[0, 1, 2, 3, 4, 5, 6, 7]],
+    "switch_hyperedge_strategy": ["uc-min"]
+  },
+  "internode_sketch": {
+    "strategy": "relay",
+    "internode_conn": "direct-map",
+    "gpus_to_sender_rev_map": {
+      "0": [0],
+      "1": [1],
+      "2": [2],
+      "3": [3],
+      "4": [4],
+      "5": [5],
+      "6": [6],
+      "7": [7]
+    },
+    "enforce_ordering": true
+  },
+  "symmetry_offsets": [[8, 16]],
+  "hyperparameters": {
+    "input_chunkup": 2
+  }
+}
