@@ -1,0 +1,583 @@
+{
+  "policy": "nearest_downstream_compute",
+  "ranks": [
+    {
+      "rank": 0,
+      "real_collectives": [
+        {
+          "id": 1,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 3,
+          "name": "COMM_COLL_NODE_moe_dispatch_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 5,
+          "name": "COMM_COLL_NODE_moe_combine_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 11,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 1,
+      "real_collectives": [
+        {
+          "id": 24,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 26,
+          "name": "COMM_COLL_NODE_moe_dispatch_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 28,
+          "name": "COMM_COLL_NODE_moe_combine_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 34,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 2,
+      "real_collectives": [
+        {
+          "id": 47,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 49,
+          "name": "COMM_COLL_NODE_moe_dispatch_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 51,
+          "name": "COMM_COLL_NODE_moe_combine_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 57,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 3,
+      "real_collectives": [
+        {
+          "id": 70,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 72,
+          "name": "COMM_COLL_NODE_moe_dispatch_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 74,
+          "name": "COMM_COLL_NODE_moe_combine_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 80,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 4,
+      "real_collectives": [
+        {
+          "id": 93,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 95,
+          "name": "COMM_COLL_NODE_moe_dispatch_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 97,
+          "name": "COMM_COLL_NODE_moe_combine_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 103,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 5,
+      "real_collectives": [
+        {
+          "id": 116,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 118,
+          "name": "COMM_COLL_NODE_moe_dispatch_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 120,
+          "name": "COMM_COLL_NODE_moe_combine_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 126,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 6,
+      "real_collectives": [
+        {
+          "id": 139,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 141,
+          "name": "COMM_COLL_NODE_moe_dispatch_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 143,
+          "name": "COMM_COLL_NODE_moe_combine_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 149,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 7,
+      "real_collectives": [
+        {
+          "id": 162,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 164,
+          "name": "COMM_COLL_NODE_moe_dispatch_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 166,
+          "name": "COMM_COLL_NODE_moe_combine_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 172,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 8,
+      "real_collectives": [
+        {
+          "id": 185,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 187,
+          "name": "COMM_COLL_NODE_moe_dispatch_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 189,
+          "name": "COMM_COLL_NODE_moe_combine_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 195,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 9,
+      "real_collectives": [
+        {
+          "id": 208,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 210,
+          "name": "COMM_COLL_NODE_moe_dispatch_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 212,
+          "name": "COMM_COLL_NODE_moe_combine_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 218,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 10,
+      "real_collectives": [
+        {
+          "id": 231,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 233,
+          "name": "COMM_COLL_NODE_moe_dispatch_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 235,
+          "name": "COMM_COLL_NODE_moe_combine_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 241,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 11,
+      "real_collectives": [
+        {
+          "id": 254,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 256,
+          "name": "COMM_COLL_NODE_moe_dispatch_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 258,
+          "name": "COMM_COLL_NODE_moe_combine_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 264,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 12,
+      "real_collectives": [
+        {
+          "id": 277,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 279,
+          "name": "COMM_COLL_NODE_moe_dispatch_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 281,
+          "name": "COMM_COLL_NODE_moe_combine_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 287,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 13,
+      "real_collectives": [
+        {
+          "id": 300,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 302,
+          "name": "COMM_COLL_NODE_moe_dispatch_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 304,
+          "name": "COMM_COLL_NODE_moe_combine_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 310,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 14,
+      "real_collectives": [
+        {
+          "id": 323,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 325,
+          "name": "COMM_COLL_NODE_moe_dispatch_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 327,
+          "name": "COMM_COLL_NODE_moe_combine_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 333,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 15,
+      "real_collectives": [
+        {
+          "id": 346,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 348,
+          "name": "COMM_COLL_NODE_moe_dispatch_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 350,
+          "name": "COMM_COLL_NODE_moe_combine_ALLTOALL",
+          "bytes": 134217728,
+          "compute_distance_edges": 1,
+          "priority": 24
+        },
+        {
+          "id": 356,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    }
+  ],
+  "independent_different_urgency_pairs_total": 0,
+  "launch_ids_changed_total": 0
+}

@@ -1,0 +1,7 @@
+workload,topology,cadentflow_jct_us,cadentflow_jct_ms,nccl_jct_us,jct_change_pct,normalized_jct,cadentflow_exposed_comm_us,nccl_exposed_comm_us,independent_unequal_urgency_pairs_all_ranks
+llm-v1,ring,16406.309,16.406309,16406.309,0.0,1.0,13403.309,13403.309,0
+llm-v1,torus,16452.132,16.452132000000002,16452.132,0.0,1.0,13449.132,13449.132,0
+llm-v1,rail,5786.011,5.786011,5786.011,0.0,1.0,2783.011,2783.011,0
+moe-v1,ring,62028.885,62.028885,62028.885,0.0,1.0,56021.885,56021.885,0
+moe-v1,torus,33869.566,33.869566,33869.566,0.0,1.0,27862.566,27862.566,0
+moe-v1,rail,12477.455,12.477454999999999,12477.455,0.0,1.0,6470.455,6470.455,0

@@ -326,3 +326,7 @@ Today: sibling YAML configs + shared generators + overwrite `generated/`.
 ## Spec / checklist
 
 Full design notes, acceptance criteria, and metrics definitions: [`REQUIREMENTS.md`](REQUIREMENTS.md).
+
+## CadentFlow-inspired scheduler
+
+See [scheduler documentation](schedulers/cadentflow/README.md) for the priority rule, limitations and six-case runner. From `simulation/`, run `bash scripts/run_cadentflow_matrix.sh` after building the shared Docker image.
