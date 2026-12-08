@@ -1,0 +1,359 @@
+{
+  "policy": "nearest_downstream_compute",
+  "ranks": [
+    {
+      "rank": 0,
+      "real_collectives": [
+        {
+          "id": 1,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 12
+        },
+        {
+          "id": 7,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 1,
+      "real_collectives": [
+        {
+          "id": 12,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 12
+        },
+        {
+          "id": 18,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 2,
+      "real_collectives": [
+        {
+          "id": 23,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 12
+        },
+        {
+          "id": 29,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 3,
+      "real_collectives": [
+        {
+          "id": 34,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 12
+        },
+        {
+          "id": 40,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 4,
+      "real_collectives": [
+        {
+          "id": 45,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 12
+        },
+        {
+          "id": 51,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 5,
+      "real_collectives": [
+        {
+          "id": 56,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 12
+        },
+        {
+          "id": 62,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 6,
+      "real_collectives": [
+        {
+          "id": 67,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 12
+        },
+        {
+          "id": 73,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 7,
+      "real_collectives": [
+        {
+          "id": 78,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 12
+        },
+        {
+          "id": 84,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 8,
+      "real_collectives": [
+        {
+          "id": 89,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 12
+        },
+        {
+          "id": 95,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 9,
+      "real_collectives": [
+        {
+          "id": 100,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 12
+        },
+        {
+          "id": 106,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 10,
+      "real_collectives": [
+        {
+          "id": 111,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 12
+        },
+        {
+          "id": 117,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 11,
+      "real_collectives": [
+        {
+          "id": 122,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 12
+        },
+        {
+          "id": 128,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 12,
+      "real_collectives": [
+        {
+          "id": 133,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 12
+        },
+        {
+          "id": 139,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 13,
+      "real_collectives": [
+        {
+          "id": 144,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 12
+        },
+        {
+          "id": 150,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 14,
+      "real_collectives": [
+        {
+          "id": 155,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 12
+        },
+        {
+          "id": 161,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    },
+    {
+      "rank": 15,
+      "real_collectives": [
+        {
+          "id": 166,
+          "name": "COMM_COLL_NODE_tp_activation_ALLREDUCE",
+          "bytes": 67108864,
+          "compute_distance_edges": 1,
+          "priority": 12
+        },
+        {
+          "id": 172,
+          "name": "COMM_COLL_NODE_dp_grad_bucket_ALLREDUCE",
+          "bytes": 268435456,
+          "compute_distance_edges": null,
+          "priority": 1
+        }
+      ],
+      "independent_collective_pairs": [],
+      "independent_different_urgency_pairs": [],
+      "launch_ids_changed": 0
+    }
+  ],
+  "independent_different_urgency_pairs_total": 0,
+  "launch_ids_changed_total": 0
+}

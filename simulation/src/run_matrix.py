@@ -4,7 +4,7 @@ Docker/matrix runner: LLM-v1 | MoE-v1  ×  Ring | Rail | Torus  ×  scheduler.
 Environment:
   WORKLOAD=llm-v1|moe-v1          (required for matrix mode; default llm-v1)
   TOPOLOGY=ring|rail|torus        (default rail)
-  SCHEDULER=nccl|baseline         (default nccl)
+  SCHEDULER=nccl|baseline|cadentflow         (default nccl)
   BACKEND=ns3|analytical          (default ns3 — fair matrix baseline)
   GENERATE=1|0                    regenerate text workload (default 1)
   ASTRA_SIM_HOME                  Astra-SIM checkout (default /opt/astra-sim)
@@ -22,7 +22,7 @@ from pathlib import Path
 from .config_loader import load_config, project_root
 from .io_util import write_json_replace, write_text_replace
 from .ns3_backend import ns3_binary, ns3_root, prepare_ns3_inputs, run_ns3_cmd
-from .results_parser import build_results_document, write_results
+from .results_parser import build_results_document, parse_astra_log, write_results
 from .run_sim import astra_binary, astra_home, convert_text_to_et, env_flag
 from .workload.llm_params import llm_params_from_config
 from .workload.llm_workload import build_llm_workload_document
@@ -33,7 +33,7 @@ from .workload.text_trace import write_llm_text_workload, write_moe_text_workloa
 
 VALID_WORKLOADS = {"llm-v1", "moe-v1"}
 VALID_TOPOLOGIES = {"ring", "rail", "torus"}
-VALID_SCHEDULERS = {"nccl", "baseline"}
+VALID_SCHEDULERS = {"nccl", "baseline", "cadentflow"}
 VALID_BACKENDS = {"ns3", "analytical"}
 
 TOPOLOGY_NPUS = {
@@ -236,6 +236,20 @@ def main() -> int:
     et_prefix = wl_dir / "workload_et"
     convert_text_to_et(text_path, et_prefix, npus)
 
+    if scheduler == "cadentflow":
+        from .cadentflow import annotate_traces
+        audit = annotate_traces(et_prefix, npus, generated / "cadentflow-priorities.json")
+        expected_sizes = sorted(round(c["size_mib"] * 1024**2)
+                                for c in workload_doc["expected_collectives_per_step"]
+                                for _ in range(workload_doc["training_steps"]))
+        for rank_audit in audit["ranks"]:
+            actual_sizes = sorted(c["bytes"] for c in rank_audit["real_collectives"])
+            if actual_sizes != expected_sizes:
+                raise ValueError(f"Rank {rank_audit['rank']} collective payloads differ from contract: "
+                                 f"{actual_sizes} != {expected_sizes}")
+        print("CadentFlow independent pairs with different urgency:",
+              audit["independent_different_urgency_pairs_total"])
+
     home = astra_home()
     log_path = generated / "astra_sim.log"
 
@@ -269,6 +283,11 @@ def main() -> int:
             remote_memory=remote_memory,
             log_path=log_path,
         )
+
+    if scheduler == "cadentflow":
+        rows = parse_astra_log(log_text)["npu_rows"]
+        if sorted(r["sys_id"] for r in rows) != list(range(npus)):
+            raise RuntimeError("CadentFlow run did not finish exactly once on every rank")
 
     results = build_results_document(
         run_name=run_name,
